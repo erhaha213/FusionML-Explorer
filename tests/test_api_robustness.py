@@ -6,7 +6,8 @@ unknown codes, oversized or odd strings, a broken body. The API must answer it w
 - a 200 whose JSON is strictly valid (no NaN or Infinity), for input that is valid but unusual.
 
 It must never return a 500. The app runs on the real data and model when they exist, so the ML
-code paths are exercised; otherwise it runs on the committed AME2020 excerpt only.
+code paths are exercised. Otherwise (for example in a fresh clone, which has no trained model) it
+runs on the committed AME2020 excerpt only, and a valid ML request must get the uniform 503.
 """
 
 from __future__ import annotations
@@ -23,11 +24,14 @@ from backend.settings import PROJECT_ROOT, Settings
 from tests.conftest import AME_FIXTURE
 
 
+REAL = Settings(project_root=PROJECT_ROOT, data_dir=PROJECT_ROOT / "data", models_dir=PROJECT_ROOT / "models", frontend_dir=PROJECT_ROOT / "frontend")
+HAS_MODEL = REAL.model_file.is_file() and REAL.processed_dataset.is_file() and REAL.ame2020_mass_table.is_file()
+
+
 @pytest.fixture(scope="module")
 def api(tmp_path_factory) -> TestClient:
-    real = Settings(project_root=PROJECT_ROOT, data_dir=PROJECT_ROOT / "data", models_dir=PROJECT_ROOT / "models", frontend_dir=PROJECT_ROOT / "frontend")
-    if real.model_file.is_file() and real.processed_dataset.is_file() and real.ame2020_mass_table.is_file():
-        return TestClient(create_app(real), raise_server_exceptions=False)
+    if HAS_MODEL:
+        return TestClient(create_app(REAL), raise_server_exceptions=False)
     root = tmp_path_factory.mktemp("app")
     ame = root / "data" / "raw" / "ame2020" / "mass_1.mas20.txt"
     ame.parent.mkdir(parents=True)
@@ -47,11 +51,15 @@ def _strict_json(text: str):
 
 def _check(response) -> None:
     assert response.status_code != 500, response.text
-    assert response.status_code in (200, 404, 422), (response.status_code, response.text)
+    # Without the trained model, a request that passes validation is answered 503 (model unavailable).
+    allowed = (200, 404, 422) if HAS_MODEL else (200, 404, 422, 503)
+    assert response.status_code in allowed, (response.status_code, response.text)
     body = _strict_json(response.text)
     if response.status_code != 200:
         assert set(body) == {"error"}, body
         assert isinstance(body["error"]["type"], str) and body["error"]["message"], body
+    if response.status_code == 503:
+        assert body["error"]["type"] in ("ModelUnavailableError", "DataUnavailableError"), body
 
 
 BAD_NUMBERS = [0, -1, -1e-300, 1e5 + 1, 1e308, "abc", "", None, True, [], {}, "1e5"]

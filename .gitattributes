@@ -1,0 +1,12 @@
+# Source code and documentation: stored with LF line endings; each checkout uses the platform's convention.
+* text=auto
+
+# Files that are checksummed or compared byte for byte are stored exactly as written, so every platform
+# checks out the same bytes:
+# - the vendored libraries, whose SHA-256 is recorded in frontend/vendor/README.md;
+# - the processed dataset, whose SHA-256 is recorded in models/model_card.json and models/evaluation/results.json;
+# - the model's evaluation artifacts and the test fixtures.
+frontend/vendor/** -text
+data/** -text
+models/** -text
+tests/fixtures/** -text
