@@ -1,0 +1,82 @@
+{
+  "description": "Conceptual particle and radiation catalog. Masses are not stored here: massive particles link to their AME2020 nuclide. Visual hints are defaults for the illustrative animation only. Nothing here describes or recommends a real beam or apparatus.",
+  "particles": [
+    {
+      "code": "g",
+      "name": "photon",
+      "symbol": "γ",
+      "category": "radiation",
+      "Z": 0,
+      "A": 0,
+      "nuclide": null,
+      "aliases": ["gamma", "photon", "γ"],
+      "visual": {"color": "#FFE066"}
+    },
+    {
+      "code": "n",
+      "name": "neutron",
+      "symbol": "n",
+      "category": "nucleon",
+      "Z": 0,
+      "A": 1,
+      "nuclide": "n",
+      "aliases": ["neutron"],
+      "visual": {"color": "#9AA5B1"}
+    },
+    {
+      "code": "p",
+      "name": "proton",
+      "symbol": "p",
+      "category": "nucleon",
+      "Z": 1,
+      "A": 1,
+      "nuclide": "H-1",
+      "aliases": ["proton"],
+      "visual": {"color": "#FF6B6B"}
+    },
+    {
+      "code": "d",
+      "name": "deuteron",
+      "symbol": "d",
+      "category": "light ion",
+      "Z": 1,
+      "A": 2,
+      "nuclide": "H-2",
+      "aliases": ["deuteron", "D"],
+      "visual": {"color": "#4DABF7"}
+    },
+    {
+      "code": "t",
+      "name": "triton",
+      "symbol": "t",
+      "category": "light ion",
+      "Z": 1,
+      "A": 3,
+      "nuclide": "H-3",
+      "aliases": ["triton", "T"],
+      "visual": {"color": "#38D9A9"}
+    },
+    {
+      "code": "h",
+      "name": "helion (helium-3 nucleus)",
+      "symbol": "³He",
+      "category": "light ion",
+      "Z": 2,
+      "A": 3,
+      "nuclide": "He-3",
+      "aliases": ["helion", "he3", "3he"],
+      "visual": {"color": "#FFA94D"}
+    },
+    {
+      "code": "a",
+      "name": "alpha particle (helium-4 nucleus)",
+      "symbol": "α",
+      "category": "light ion",
+      "Z": 2,
+      "A": 4,
+      "nuclide": "He-4",
+      "aliases": ["alpha", "α", "he4", "4he"],
+      "visual": {"color": "#F783AC"}
+    }
+  ]
+}

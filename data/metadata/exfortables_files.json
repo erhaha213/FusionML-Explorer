@@ -1,0 +1,930 @@
+{
+  "repo": "IAEA-NDS/exfortables_py",
+  "commit": "f9c2d73f780b576cf1276b8e4018fddd1430fee8",
+  "files": [
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_A.Galonsky-C0041-005-0-1956.txt",
+      "git_blob_sha1": "8557f754d56be11f7cef8bf877eba22c27efb687",
+      "sha256": "ec654d7a9aa3712231184dde990050b20427e1094795a3aed2da21657dcb2765",
+      "size_bytes": 1285
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_D.L.Allan-C0023-002-0-1951.txt",
+      "git_blob_sha1": "2b6786bf318851638a8fd7c48b1fab23d63eaa94",
+      "sha256": "d81a6363b77b67a1a5dbf926a0265f20d2f6584e415820382a881af2f4a96581",
+      "size_bytes": 1602
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_E.M.Balabanov-A1172-002-0-1957.txt",
+      "git_blob_sha1": "43b26bffcd0cd1fab38e883de3aa704d23a1ce67",
+      "sha256": "e9c1a8f741410fdf397f23da166e203ee54ab5d20e391268cd8647ad75f8e0d1",
+      "size_bytes": 1297
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_E.M.Balabanov-A1172-003-0-1957.txt",
+      "git_blob_sha1": "c21defde36a42142e6ea592cdfb7b8ba33444176",
+      "sha256": "48a166b56ea8e9256dc22792df88b0ab1f6b5f02000f4af492ae8d8c46b2f9ee",
+      "size_bytes": 3925
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_E.Magiera-C0026-007-0-1975.txt",
+      "git_blob_sha1": "21893102eb50a47a6b6f92c245df175e05b33a8d",
+      "sha256": "558e8295fdfae1a14781adf908b6dd648b650643e56d6c7f9a3705ac081fd85a",
+      "size_bytes": 1492
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_H.Liskien-A1007-016-0-1973.txt",
+      "git_blob_sha1": "990facf542c3be10765697886f9d19e86b25a707",
+      "sha256": "33772e0367fcdd886e3e976c5240aa024706eba410cbab22f30b8a9fdeae24f7",
+      "size_bytes": 5286
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_H.Liskien-A1007-019-0-1973.txt",
+      "git_blob_sha1": "605987cc58219289a9442fec4b8dfe5528c298ac",
+      "sha256": "fc14a74f80388c5b8f552a7f65bad81a469c4a33bdb8dacc905a811ed375c3c4",
+      "size_bytes": 3607
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_J.E.Brolley Jr-C0038-004-0-1951.txt",
+      "git_blob_sha1": "0ff6b081aeeb6bf872c1ebd94fbb29891c34eb51",
+      "sha256": "7106ad8b0e5baeaacb0ff377f8b068151f3d2bbbe5d5204608086d1a27e3eca9",
+      "size_bytes": 894
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_J.P.Conner-C0008-004-0-1952.txt",
+      "git_blob_sha1": "5a04f072e7b0d846fcfe6e208c39ee4f39d3073a",
+      "sha256": "95f6557bb57392c3f86f4a01e524f50d9d3bd1ac80872670c04afcf447fd8b58",
+      "size_bytes": 1308
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_J.P.Conner-C0008-005-0-1952.txt",
+      "git_blob_sha1": "b8deb012ab3c0041273913e9ec80877364ff8312",
+      "sha256": "0c34ca9fb2a0202d812b3f7d3898c4fa98067b037bd97c95d2c72b51fd12c7fc",
+      "size_bytes": 874
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_L.Stewart-D0014-002-0-1975.txt",
+      "git_blob_sha1": "db28586e9ed0c07e99e73d10c1e5234817e36c32",
+      "sha256": "16f4127a7b179e34f720ce65dc595cb264cfe42158d968e8a0c6abc3745c2292",
+      "size_bytes": 4479
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_M.D.Goldberg-C0042-006-0-1961.txt",
+      "git_blob_sha1": "f6202c4e3ef915e653d3c36dcf569292e644b456",
+      "sha256": "36638d6c152a1149c8274569a4b1993ebdfface76e9f96141b9072a9101306e7",
+      "size_bytes": 1221
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_M.Drosg-A1180-004-0-1981.txt",
+      "git_blob_sha1": "5f74ebd25b8d5c1715426a3d0fe142e648b17253",
+      "sha256": "c8b7899d49e2863169d270abe7c747bd6feadf05b7b11d902d80241d8bb6ad2d",
+      "size_bytes": 1913
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_M.Drosg-D0004-006-0-1978.txt",
+      "git_blob_sha1": "011284a81d1d3f8ea1611e07e2acfe6a8bcc661d",
+      "sha256": "865c409bd099e46603a1061c45a4001c2b82f90544dbb3e4a3e97d76d2356509",
+      "size_bytes": 2652
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_M.Drosg-D0756-012-0-2015.txt",
+      "git_blob_sha1": "ca9d8f3fc2634ca4635b90c037ad96a294697547",
+      "sha256": "b6856d6e60d3fc3bea8a73f2b7c28ad21bfbc329e20cea3c1d575c098c1e5013",
+      "size_bytes": 4616
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_R.E.Brown-C0295-002-1-1987.txt",
+      "git_blob_sha1": "6d007f856c03aef98c5d09fd0ac87abcee5038fa",
+      "sha256": "90ef38578c2ac1d3e32d0a41a1c8916aff98a5f106fbb3303278c87739a1aeb2",
+      "size_bytes": 1430
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_R.E.Brown-C0295-002-2-1987.txt",
+      "git_blob_sha1": "2a116b4906651e36e1de4300508cf3cca428270d",
+      "sha256": "7657d2526855279b0b43bbcab75f3907c7d2128f69871573ccd07e385e51d5ee",
+      "size_bytes": 1435
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_R.G.Jarvis-A1042-002-0-1953.txt",
+      "git_blob_sha1": "1cc8a390573d0e204554140ce05fc98151104078",
+      "sha256": "b42ee17b24e3ba4a4cd60b4f9caa23c6ca5050868affdce32260b6cd10ab06b2",
+      "size_bytes": 1077
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_S.J.Bame Jr-C0004-002-0-1957.txt",
+      "git_blob_sha1": "a47f896197b853a48a2d306e69f858bec08e5e6a",
+      "sha256": "52b9182bfc12dae38b4ea4f8a08fd9c3137aaeb6c9bd6576d683e4ad8c634b21",
+      "size_bytes": 1863
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_T.W.Bonner-C2884-002-0-1950.txt",
+      "git_blob_sha1": "877b148654e827891b58224929341a7d8661953a",
+      "sha256": "0642bc9139fad1cafd61741eb52d781c69e9fe24c420b620658130db8f508eb4",
+      "size_bytes": 2441
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_The First Research Group-S0025-004-0-1985.txt",
+      "git_blob_sha1": "a41a036e79f962d997dbb3c27798d1bcc87f251f",
+      "sha256": "645e9c3f6a9e218d3fe52887a1c242fa1d22404c4a4933b45b9611bc06d4b300",
+      "size_bytes": 4101
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_V.A.Davidenko-C0036-002-0-1957.txt",
+      "git_blob_sha1": "2ecb6486941d732c04c98f78fb93677c5ff04843",
+      "sha256": "d3a89ff501f85d77c3a9cf0dd2e5180b9fbd115536c84f324ba0e8028c4dd6dc",
+      "size_bytes": 1775
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_V.A.Davidenko-C0036-003-0-1957.txt",
+      "git_blob_sha1": "630e096ccb4179ef20563cd2736095308bbf8a8a",
+      "sha256": "25f1ce4ebc543b461cf657b63f651d94c812f129e9ad556221e1e3ad93fda9ed",
+      "size_bytes": 1556
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_W.R.Arnold-C0018-002-0-1954.txt",
+      "git_blob_sha1": "4c3d2c9fcb775f93ece2590881202e38a9358a63",
+      "sha256": "f679f22d4c2c65b05c4f2dd3de05cd503918859380ae8002bc708723aa314061",
+      "size_bytes": 5523
+    },
+    {
+      "path": "d/H-3/d-n/xs/H-3_d-n_He-4_W.R.Arnold-C0018-003-0-1954.txt",
+      "git_blob_sha1": "a93ee9911f1454162ed2c8800fb86880a5026fb7",
+      "sha256": "13a9fafc7c92a672ba0fe6fd29b7aa19300f396c68135605266adcec3631ff0c",
+      "size_bytes": 2465
+    },
+    {
+      "path": "t/H-2/t-n/xs/H-2_t-n_He-4_A.Hemmendinger-C0022-003-0-1955.txt",
+      "git_blob_sha1": "4172f5d3076375eb5962f90418c4b834ffe45c7d",
+      "sha256": "3ac25c534009b2aa747888262cb53b7b2aaa9bb9f593ff125ef0782e4a71f479",
+      "size_bytes": 895
+    },
+    {
+      "path": "t/H-2/t-n/xs/H-2_t-n_He-4_C.P.Baker-C2719-002-0-1943.txt",
+      "git_blob_sha1": "0a0916b7e4202c45bd61cb08bad139952f530b4e",
+      "sha256": "9badb68a50083a8b3996a8109e52395d69b05a3e965d14f8600cda2c5944a06b",
+      "size_bytes": 980
+    },
+    {
+      "path": "t/H-2/t-n/xs/H-2_t-n_He-4_C.P.Baker-C2719-003-0-1943.txt",
+      "git_blob_sha1": "34b6dd234427b084497c193f1f2b6aa1c8b5bcfc",
+      "sha256": "0e7e5d2fdbc173f13542eaf3eece61aca3dcd9e86355076a48910711050c853b",
+      "size_bytes": 980
+    },
+    {
+      "path": "t/H-2/t-n/xs/H-2_t-n_He-4_E.Bretscher-C0006-004-0-1949.txt",
+      "git_blob_sha1": "a528d23095c29c6083538cfee2ec1311f792187b",
+      "sha256": "19bdfd52cc35b0d71e4bfb3d07edffb5e8430591c6e4a64f004262a1864d3e5a",
+      "size_bytes": 2598
+    },
+    {
+      "path": "t/H-2/t-n/xs/H-2_t-n_He-4_H.V.Argo-C0001-002-0-1952.txt",
+      "git_blob_sha1": "d729bf12d1902892090468b407606f94b296c425",
+      "sha256": "a4afac4f73a6c239f15fcce42863e277e253b1f926cc84a3a444b7c709ffef17",
+      "size_bytes": 2645
+    },
+    {
+      "path": "t/H-2/t-n/xs/H-2_t-n_He-4_H.V.Argo-C0001-005-0-1952.txt",
+      "git_blob_sha1": "fd3b0e9a7142225ec974c080225da4590b955eef",
+      "sha256": "0aeaa180bda3ce4907ddf67662ecbe1df0cccfa5d3776f6665cf8c06eea9b887",
+      "size_bytes": 1112
+    },
+    {
+      "path": "t/H-2/t-n/xs/H-2_t-n_He-4_N.Jarmie-C0319-003-1-1984.txt",
+      "git_blob_sha1": "b3c03c21af0dac4b14d6b60a666c2e042689afa0",
+      "sha256": "2db51405ce107b1ed1f5b5c8711e508e314dcafc65a8a54c1fdbbe643cd0b2e8",
+      "size_bytes": 2064
+    },
+    {
+      "path": "t/H-2/t-n/xs/H-2_t-n_He-4_N.Jarmie-C0319-003-2-1984.txt",
+      "git_blob_sha1": "24f0e8acd28f2ce1f23ae25cd71077ef45adce2c",
+      "sha256": "b15eccbc9e6892bb4e292bf11b015beed599fdd0cf9c302d6073db4aff4e2162",
+      "size_bytes": 2069
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_A.Krauss-A0409-003-0-1987.txt",
+      "git_blob_sha1": "7e2a66d48d4fd65dd4949f62908b3f785cd9ef89",
+      "sha256": "07ff04dbc58e4fac1aab750d7120b0a5492677c4080e01a96736206ad5288709",
+      "size_bytes": 1575
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_A.Krauss-A0409-005-0-1987.txt",
+      "git_blob_sha1": "04fa547ec5096f029100ab3fea8db8c07e3d4f52",
+      "sha256": "750f55c9b83583aec0862fb34d0f8e9768b1abbaf06c630d5f240ceec259f316",
+      "size_bytes": 2378
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_A.S.Belov-A1299-002-0-1990.txt",
+      "git_blob_sha1": "d6a19bfce1799320ae5d7f02f855a74c01a236f4",
+      "sha256": "ac5541709d4e782e49e90583872ce58c0ed17c38133e4056e099e1933cc801a8",
+      "size_bytes": 1283
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_A.S.Ganeev-A1171-005-0-1957.txt",
+      "git_blob_sha1": "2b1c96ea3f2e0e8da7d42d6d7c90bb8fc43e7815",
+      "sha256": "3b9536d31645a2381c1f319bf86f9484ded05165f9919df38bc075589cc4add4",
+      "size_bytes": 1427
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_A.S.Ganeev-A1171-006-0-1957.txt",
+      "git_blob_sha1": "0c665c25f66c9cc1950ca3b4e8098ca73a6a35ec",
+      "sha256": "8cce3cdaafaa5666e9b6e48b6969b310d877c9229a8eec1389d3581ec650379a",
+      "size_bytes": 2887
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_A.Tumino-D0651-003-0-2011.txt",
+      "git_blob_sha1": "189e467aa0d751cff5bfb93f52ba53f18f1b57fd",
+      "sha256": "1e717474e0eadaa63f9bf2c8c29787585b2bf055ef4bd6ee60146ecc6c8de82c",
+      "size_bytes": 6292
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_D.L.Booth-C0033-004-0-1956.txt",
+      "git_blob_sha1": "ceef587c85a8c8023c3b5b210f4f031c55c0ee77",
+      "sha256": "9defe8574732cc42fbcabd2efab26494923a064f020bafbea0a47c620040fb54",
+      "size_bytes": 962
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_D.Lattuada-C2236-003-0-2016.txt",
+      "git_blob_sha1": "a43db5b9b6e59980b05eafe7da06c811f666b912",
+      "sha256": "aff170bf3dcf3eac1247f151c2917824ff69028c32f64dc678dfb34ef6c01b33",
+      "size_bytes": 3154
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_D.Lattuada-C2236-005-0-2016.txt",
+      "git_blob_sha1": "6801909b4568e058d194e1fb729e8894d11c28dc",
+      "sha256": "26d879a1a171c978c8bba49dfff96d876ce34b8d4700840228e054a2989c0911",
+      "size_bytes": 1186
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_D.S.Leonard-C1499-003-0-2006.txt",
+      "git_blob_sha1": "d797a27415191278f3989520bd7d4d4d14967883",
+      "sha256": "d84ad140c6651fd3a2d1b7f1a69ba0b81e80ed88f335421627de0ddede666d0b",
+      "size_bytes": 1437
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_G.Preston-A1142-002-0-1954.txt",
+      "git_blob_sha1": "daf65b303a80a5d711e047308666dcf3cd3964a6",
+      "sha256": "9cc5d9ed409886ebe64216d434e0921a7370f9da7e91c158a43fc1124f524d7b",
+      "size_bytes": 1222
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_G.T.Hunter-A1150-004-0-1949.txt",
+      "git_blob_sha1": "617f5af5d923d3b24cd304d457d2d0ce58d0121f",
+      "sha256": "e532bd050d5141c62705aa30b10fd0eeb7775d512590f0a404685b83a5ed99a9",
+      "size_bytes": 1642
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_H.Liskien-A1007-010-0-1973.txt",
+      "git_blob_sha1": "35f082f68b14701e20d7dec0f6ece86a503b892e",
+      "sha256": "b262774a3d83ca593409ac929e2c9e57550df6076798364d3a52ce6b75453caa",
+      "size_bytes": 5286
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_H.Liskien-A1007-013-0-1973.txt",
+      "git_blob_sha1": "a39c4b7b8c129816ebc713121d3ac51bdfe9ad64",
+      "sha256": "7ac60bf7d144ebce6d90bb33e56d4120725b5d726bd8087b88a23b2b91373b30",
+      "size_bytes": 8425
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_J.H.Manley-A1176-002-0-1946.txt",
+      "git_blob_sha1": "e842d5e2ccab30f01532eb1f9fd5252a50c8263a",
+      "sha256": "7513a15f827a75e4a3a296a3f50ea96dbe835c0409c6a24eb152c1082487c3d6",
+      "size_bytes": 1126
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_K.G.Mcneill-C0024-003-1-1951.txt",
+      "git_blob_sha1": "77113f397510c4d25dffb7ac9cf6546b4d414f0f",
+      "sha256": "8b0da152d39305f5e8fe1355ae7735e62a24128e71de437e3e97b56ea4b5bdd9",
+      "size_bytes": 1196
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_L.Lyons-O1937-004-0-1963.txt",
+      "git_blob_sha1": "143f927048a6745b72d6aadbe4e6b5ab0ed16fc2",
+      "sha256": "f0b2e6220c968ef43055073702fd0e8b635e2e33c9928ed7b58f8a46391c1808",
+      "size_bytes": 892
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_M.A.Hofstee-C1511-002-0-2001.txt",
+      "git_blob_sha1": "dea738d09e3f95793d8d7b5f1f559abb64330030",
+      "sha256": "d033a7153e0a2285c09ccfd17ed167fa149cd183b7d5054d08b221780b19975e",
+      "size_bytes": 988
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_M.A.Hofstee-C1511-008-0-2001.txt",
+      "git_blob_sha1": "1d5cc12dd3add183a409130d3c3f53b98d4a5e6d",
+      "sha256": "ee2f4e7f0748da0edcc31a46a24d4a844e5631a621790ff2e670b5a991b8ac3d",
+      "size_bytes": 993
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_M.D.Goldberg-C0043-005-0-1960.txt",
+      "git_blob_sha1": "4450fb8fa801b0f407f0ae6c9d54acbe3267e520",
+      "sha256": "bf8ae4ea9d851763494bee9248ffd1a48b6b543ca242d28d10a132bd7eca3f22",
+      "size_bytes": 1149
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_M.Drosg-D0003-005-0-1978.txt",
+      "git_blob_sha1": "b90d69f8c492151324109d2b49fbb30a5ee43df7",
+      "sha256": "9ee8220bcea13a59869339569003b14bb9014497724faac89869e2df36506f22",
+      "size_bytes": 2433
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_M.Drosg-D0756-008-0-2015.txt",
+      "git_blob_sha1": "3a3aa4bb41fe39820731c73b6a28b0b4e8899bde",
+      "sha256": "a3c126de6bcec01650cab5f1a123e95b45506306cb915ba2a37b371312446f27",
+      "size_bytes": 2061
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_N.Ying-A1076-006-0-1973.txt",
+      "git_blob_sha1": "a48d810445cbb93d17d942beb2030b1fe379677a",
+      "sha256": "6c9cac6dcc0f3fe048c4d9240907e6094bba665498557514fa7082d7a2f26a46",
+      "size_bytes": 1535
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_P.R.Chagnon-A1192-002-0-1956.txt",
+      "git_blob_sha1": "6f871aaea7506cc84ee6f50f63946de7e5b29905",
+      "sha256": "e9e43ed049182120bd0ef3ccbcaaab4182de92d808e1aab9318df5b87ce09457",
+      "size_bytes": 1355
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_R.E.Brown-C0109-005-1-1990.txt",
+      "git_blob_sha1": "d828c339a9fafd7ee09684532de4fd102d6295a1",
+      "sha256": "b24bd2ed46d66d6e9aa3e2cc9b724acda8629edcebffa4cf3136173996b73499",
+      "size_bytes": 1649
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_R.E.Brown-C0109-005-2-1990.txt",
+      "git_blob_sha1": "396c116d0623fd5e00ccaa4bd3c71c4d729f0d87",
+      "sha256": "9dd04f3b2380ffaac23518c96faad737ae773f3f931130192471972c9977b6cb",
+      "size_bytes": 1654
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_R.L.Schulte-C0030-005-0-1972.txt",
+      "git_blob_sha1": "262f41dba83fa5a7240023a77cc7a668526c0ac7",
+      "sha256": "bfd169c40d412de0898f14eceb2103b49190fda65ea625e92ff429ea909bfa3d",
+      "size_bytes": 1573
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_S.T.Thornton-A1043-003-0-1969.txt",
+      "git_blob_sha1": "928d3a8304f03aaf4265c88cc07b6e3b15de82d3",
+      "sha256": "98535a2d786d23d361dd68024e61cc64d3bd67cc81004973a9bc92ff5a3e79da",
+      "size_bytes": 1142
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_The First Research Group-S0025-002-0-1985.txt",
+      "git_blob_sha1": "0a8dec52df1e2468db4f06cf1d7ac46ae734d9fb",
+      "sha256": "a17f1c38ce358953f7b7aa6bbc3b967b230b033565639dfee5e340fcb669af29",
+      "size_bytes": 4904
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_U.Greife-O1171-002-2-1995.txt",
+      "git_blob_sha1": "66ab7f581cc8f95aaf89308e5fc8d12e0c354d57",
+      "sha256": "bb9e699b498bc1761b42003c18f7ffec8a8da86060e73f23a35e580cdbb186db",
+      "size_bytes": 1484
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_V.A.Davidenko-A1168-002-0-1957.txt",
+      "git_blob_sha1": "e9870b8bae923dd5060d32366f6ee9e794653382",
+      "sha256": "3b58e2dd3970e8f3634af7490290d0a994b619bf7a6849af1219ea1a00e714a3",
+      "size_bytes": 2397
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_V.M.Bystritsky-A0726-002-1-2008.txt",
+      "git_blob_sha1": "50d731fae4707e43f49dc9725a6b0529e76e813f",
+      "sha256": "2e4f148d03b56f9837178eeee1aeda963b053c48b80a3fa258b8cbe345f800aa",
+      "size_bytes": 1448
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_V.M.Bystritsky-A0726-002-2-2008.txt",
+      "git_blob_sha1": "d2f6464bb39ffd80e7b427cb42198b9548c81eea",
+      "sha256": "d13c57f37ccfc56342601e038fb606be274bbdbf9470a392c2a5c4781ac948d0",
+      "size_bytes": 1448
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_V.M.Bystritsky-A0726-003-1-2008.txt",
+      "git_blob_sha1": "180c7738e5201e0b4e1d2c7673f0b40fc6f2c90d",
+      "sha256": "d8def7a11125e53723fc3ef6bd889c0986b4dc67aa8b89d66522bddf19d82fd2",
+      "size_bytes": 1451
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_V.M.Bystritsky-A0726-003-2-2008.txt",
+      "git_blob_sha1": "63257253086c64ccba7c4555c0495eca8dd51af0",
+      "sha256": "2f2043708b22deb0aa25908ad7e4714129b40c862c6435a0549e5e0d1ef5e229",
+      "size_bytes": 1451
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_V.M.Bystritsky-A0940-004-0-2012.txt",
+      "git_blob_sha1": "47be0e5eb0dbda31f2cc98a6b862340e99eae8cb",
+      "sha256": "8106d9a0b2da7f73687f05d8578d0fb9d91488fcb217e18dc138a4f33463aaa0",
+      "size_bytes": 1883
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_V.M.Bystritsky-A0940-005-0-2012.txt",
+      "git_blob_sha1": "5dade9346e3d94f78f2a77836124a46dfd6e1df5",
+      "sha256": "ae64483fb803e57bc3e9f77a33c541c307d122b19c9739ca11487d3746c80edf",
+      "size_bytes": 2175
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_V.M.Bystritsky-A0941-002-0-2012.txt",
+      "git_blob_sha1": "148b349948395a43b48609902b7643f79dfffe24",
+      "sha256": "36919793ed0e5f5fd22202e08e04b57931d1a05755d67d4c2f277704ed0343e4",
+      "size_bytes": 1228
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_Vyach.M.Bystritsky-O1263-002-0-2003.txt",
+      "git_blob_sha1": "a7e343e1fac715b3a71795b18f9bc3ed6ba787af",
+      "sha256": "0c0efe860e1121a5ec78da19dadfeeb48b1d4a61a229c161f2637603959e134e",
+      "size_bytes": 922
+    },
+    {
+      "path": "d/H-2/d-n/xs/H-2_d-n_He-3_W.R.Arnold-C0018-006-0-1954.txt",
+      "git_blob_sha1": "f151a5ce98a06d5172cdf73e0e53ccfb8e33d566",
+      "sha256": "262129e673678c53bf1479020291b5fc84615999c71c61b35010d3d449454336",
+      "size_bytes": 2246
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_A.C.Graves-A1177-002-0-1946.txt",
+      "git_blob_sha1": "2416cd8fb1721d85cd889476aeeaafbcbba21109",
+      "sha256": "c17a2d4553601cfe00ddee922cce8e0c85ca24aeac81e7e5f6744d28020a93e7",
+      "size_bytes": 1126
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_A.Krauss-A0409-002-0-1987.txt",
+      "git_blob_sha1": "8fe2376100bd27971d027294b43f631c4f3b010c",
+      "sha256": "4dd1fe95476bbc35d5121b8c50e6cf889e7bc47cbe78c4cd7c108a761189e073",
+      "size_bytes": 1867
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_A.Krauss-A0409-004-0-1987.txt",
+      "git_blob_sha1": "ac522dc51def850853457f4bdc6fc1f51d024836",
+      "sha256": "fc316fa7979d9e8fee99af36908c1c685c9293ceccce802a3898a8c939018f2e",
+      "size_bytes": 2378
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_A.Krauss-A0409-009-0-1987.txt",
+      "git_blob_sha1": "b5d9db319e3d26962b8a09dcd469cd1e16d5581f",
+      "sha256": "0991a3f2a818bcf8feec658cce236682857255b798cc4facb7cdcc8b91b295f4",
+      "size_bytes": 896
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_A.Rinollo-O2217-002-0-2005.txt",
+      "git_blob_sha1": "5fd3441f3d97b2926745efc171d5dfe5ae4ec872",
+      "sha256": "f589373b0cf990c14eb80691690acde9becc53bb6192d581c5d700ec6ddf504a",
+      "size_bytes": 1586
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_A.S.Ganeev-A1171-003-0-1957.txt",
+      "git_blob_sha1": "ce7aeff8d0b254f29dc7ebce8645e74b67ea95e8",
+      "sha256": "dc6b7713c47bbe3a30488f8a8f8d703b6ae1861b35be94c889bbb71f228be3e0",
+      "size_bytes": 2157
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_A.Tumino-D0651-002-1-2011.txt",
+      "git_blob_sha1": "8473c1f10c0a1531d54f3ed4f13fefcae5c29297",
+      "sha256": "17f9defb61fc6acaa9b1258844efa1088fdcdda2b3168c7d835acb60a9af1251",
+      "size_bytes": 7752
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_A.Tumino-D0651-002-2-2011.txt",
+      "git_blob_sha1": "e8451eb752ba6be0ada96a014f229253b72e5d9a",
+      "sha256": "da29b7a0505a7d87a0ed2773f4c70fe6504dec1be178cb31239a3b1e3ac9149c",
+      "size_bytes": 7752
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_A.Von-Engel-A1157-002-0-1961.txt",
+      "git_blob_sha1": "e0319fb60ea68355a6deecc753f06bcb07ef5223",
+      "sha256": "571dcc54e60b6e376823e0105692cfdba398bf66a136b862b9f23b2abdab380c",
+      "size_bytes": 1200
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_C.F.Cook-A1175-002-0-1953.txt",
+      "git_blob_sha1": "2918960f339ba153d86a497904cadb75effa0a1d",
+      "sha256": "450f7d17c835fe40e4166258bb11ccce546455808ad5a1708bbd4f95e506c160",
+      "size_bytes": 1865
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_Chengbo Li-S0189-002-0-2015.txt",
+      "git_blob_sha1": "54ae89a4518338a3ea1aff494142956a5a07b1e8",
+      "sha256": "ed8b6c13560277dae0f8c70a073052eab06a72e1fc2ccd81594b5e1b895b5b29",
+      "size_bytes": 6686
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_Chengbo Li-S0211-002-0-2017.txt",
+      "git_blob_sha1": "cb27c64dfe5f16e0d45ec15508d7d4ee67813a5a",
+      "sha256": "d8abb6fa5fe9de3eaf4b1043dd02f826907c48c076d8bf00c64035a8e1c262b8",
+      "size_bytes": 4715
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_D.L.Booth-C0033-005-0-1956.txt",
+      "git_blob_sha1": "0b89c3b89480aa87ec1f891008de7efd8b73dd5b",
+      "sha256": "df00a2030c839a559224f0820be0fdecc7047b0fb0712ff82fa47c2bd5882c2a",
+      "size_bytes": 962
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_D.S.Leonard-C1499-002-0-2006.txt",
+      "git_blob_sha1": "8a72b477ccd86df002cc14e7e02d739d034a8001",
+      "sha256": "030e0147b366a17ef7e8b1aca785459a848e2c0b0c19f0bf8d2811faabbd60aa",
+      "size_bytes": 1437
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_E.Bretscher-A1143-002-0-1948.txt",
+      "git_blob_sha1": "908b8aaf25ba017932744b8c835818d939aade5e",
+      "sha256": "03cd80a5ad4709a7604769b8d8dc610fa5237e9a9d3e7e6d9126e39be44a43b1",
+      "size_bytes": 1494
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_F.Raiola-O1073-002-0-2002.txt",
+      "git_blob_sha1": "4fcb1e4db400e899c01ab00a2ff09612918b68c6",
+      "sha256": "121f13d4e05583228d773ec7472933b7e77ddfd74c1a069fc49e2d2328790aaf",
+      "size_bytes": 6234
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_F.Raiola-O1220-002-0-2004.txt",
+      "git_blob_sha1": "de3a22aa8b6503f74aa6c37e47a1e22f2154ef5e",
+      "sha256": "ea98c0eaa2f89a07e403acf34d423132b27b23e1bf9f69835eb6a271aed9dd5c",
+      "size_bytes": 2569
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_F.Raiola-O1220-003-0-2004.txt",
+      "git_blob_sha1": "1260743d154117c1d229587aeb7ca891b09396c1",
+      "sha256": "51066eb1e692890b583287627056fcde91f6e7d8c985654ad4452643da9399db",
+      "size_bytes": 2569
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_F.Raiola-O1220-004-0-2004.txt",
+      "git_blob_sha1": "2c8775e2cc9af799688fda181f9d1bfe81fe5d1d",
+      "sha256": "7bb049fd267cd5355774c736c67978b7ecbfd64c8c709f83bff2f8a027ef8dd6",
+      "size_bytes": 2569
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_F.Raiola-O1220-005-0-2004.txt",
+      "git_blob_sha1": "59c8841a9d15e8f84fe0a2216f263e05c4f71b42",
+      "sha256": "78c13a871735027117ba0e6656363ec9f3c3bfbc0fd39001dcf25609c4cf636d",
+      "size_bytes": 2569
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_F.Raiola-O1381-002-0-2002.txt",
+      "git_blob_sha1": "732ecb645b53f9c05fde0331aa93a3e165e6bf6d",
+      "sha256": "c8eb1d33d183462fb4820fdfe48e238313f3b09851c2554d2d978ca53cc82ed8",
+      "size_bytes": 2373
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_F.Raiola-O1381-003-0-2002.txt",
+      "git_blob_sha1": "02a911a39ee295d6f47808944dd9134b67e14a08",
+      "sha256": "5c5f6e76a1192873a0b05726e4580599c2567589d77d1785f3e6bae0c5884de5",
+      "size_bytes": 2884
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_F.Raiola-O1381-004-0-2002.txt",
+      "git_blob_sha1": "d30aa41374f07b6c01cb0966148f38481d61c99d",
+      "sha256": "cecb4fa00e0c7f4c0859932f9c6dba265999a8fd01412f0b8d297893506510d5",
+      "size_bytes": 3030
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_F.Raiola-O1381-005-0-2002.txt",
+      "git_blob_sha1": "19dc09f5f7a23ab0e7b74f47773d033ce18c60a7",
+      "sha256": "6b6ced76e3ac36809fee6dd35cea5abf9e46497a8b42e22fbd312f9c23b2cc30",
+      "size_bytes": 2592
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_G.Preston-A1142-003-0-1954.txt",
+      "git_blob_sha1": "d94c1c153e2b0b076ca80d38a7558e9dcde40b2a",
+      "sha256": "e84ed9da9cda7fa3912c6ff3eca107531a588b35e21fe8a24a3f73820e3c7f6f",
+      "size_bytes": 1222
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_J.E.Brolley Jr-C0046-005-0-1957.txt",
+      "git_blob_sha1": "1235d4fd28ab0f6ae4f165c11c14a2931b9f8a7e",
+      "sha256": "07ee4121ab1face8d3a2d2a9104d1e3458cd0fa0fb618fd0639d366ea7d72c7f",
+      "size_bytes": 1131
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_J.H.Sanders-A1028-002-0-1950.txt",
+      "git_blob_sha1": "2ecca6dd8927d19f79b5266087e78b8d1d4eadec",
+      "sha256": "f73e5069fd0973e43108b95649a87940bd23e9876a730a0140e60e4036ee5a44",
+      "size_bytes": 1285
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_J.Moffatt-C0025-002-0-1952.txt",
+      "git_blob_sha1": "1185afd49891b7fd72011e0c9f886b8aaa847358",
+      "sha256": "67cd5d72a80383abfef869754ea44b953eedbac825b1b2916798d076a74bba3b",
+      "size_bytes": 1344
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_K.G.Mcneill-C0024-003-2-1951.txt",
+      "git_blob_sha1": "64de96f69b0d03c9fdab86835388eadc6fe14005",
+      "sha256": "ffba1fbbb966e7913e3f65c5796812a5a64f8f0c3855d96f14f3e4e3e49d754e",
+      "size_bytes": 1196
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_L.Lyons-O1937-003-0-1963.txt",
+      "git_blob_sha1": "27fe9c8fb8759982e644a60407f848e80bd7e20e",
+      "sha256": "e243172d6bdec7812c21e90a68f1f00b15242e69fc0fb5b45efdc528b49bb886",
+      "size_bytes": 892
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_N.Ying-A1076-008-0-1973.txt",
+      "git_blob_sha1": "d5c619855b0b490ce48b75ffd1d03342550f67cb",
+      "sha256": "8f6f295f804034e71f63af1b58c0fa2a9f7b5fdf239cc43269f83ce9133c355f",
+      "size_bytes": 1535
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_P.A.Davenport-A1152-002-0-1953.txt",
+      "git_blob_sha1": "fcc26981c74f0d110a98c323178840ed3236c6fd",
+      "sha256": "e24677e872f52c1a2e69f0b08a1123d591f8038d3c4531cc1b65bb68605aadf3",
+      "size_bytes": 1873
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_R.E.Brown-C0109-004-1-1990.txt",
+      "git_blob_sha1": "dce31196a3246ee10809bc7c6ea8d3006bd1b5cd",
+      "sha256": "482e4ecebcce5e56b945ae0c2d176a6bb5aedfc34937e2cbb3ef2b8473dbc840",
+      "size_bytes": 1649
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_R.E.Brown-C0109-004-2-1990.txt",
+      "git_blob_sha1": "65d613cc2eb63b35e6b8ff05e6b2e005bab9c758",
+      "sha256": "b88c96d2f22d0cf1c82da5861a5ab01119ced479f4c6f588319b1424420ce225",
+      "size_bytes": 1654
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_R.G.Pizzone-O2146-002-0-2013.txt",
+      "git_blob_sha1": "16e526dc794c51114d91d5d54022af0a16758795",
+      "sha256": "0196d825918b86bb4d84f22795bcc6f58833939ca609c6dedc54450cd2de1d45",
+      "size_bytes": 1307
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_The First Research Group-S0025-003-0-1985.txt",
+      "git_blob_sha1": "ac40295a1cf93f3ddfb9d9e20d308360246761ee",
+      "sha256": "2d8f43148d48d92c7bfb8aea6d68f4d90f7c4228000fd9bfae4c98de21ae6c25",
+      "size_bytes": 4904
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_U.Greife-O1171-002-1-1995.txt",
+      "git_blob_sha1": "329d71b5739a7aac2b0c0e2cddcb73467635c782",
+      "sha256": "c533b5dfae9c99c4596c75f9b301364f4c803a4ce9ddb13727e5558f846c72f2",
+      "size_bytes": 1484
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_U.Greife-O1171-007-0-1995.txt",
+      "git_blob_sha1": "224cc3819080db696c80512700ae814d560dcf49",
+      "sha256": "80daa34c9b95ebbe8465d889adf6c9438ca862f7403051bbfaedfd167bd789eb",
+      "size_bytes": 2803
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_V.V.Volkov-A1170-003-0-1957.txt",
+      "git_blob_sha1": "3fa33e76cbfa5d7cad0737e399439cf67ae2aa43",
+      "sha256": "58bd1a7a6bce462c3e67b336aaf86d18bffffb083cbe448dcafd29dcee79f7fc",
+      "size_bytes": 1880
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_W.A.Wenzel-A1155-002-0-1952.txt",
+      "git_blob_sha1": "15ddc8321c2e7cd29a923ad4a1ac621866a2a9cb",
+      "sha256": "062de12c2b4e220ceefce95ac978490052cdc981154b8b78bd841e7efc746b68",
+      "size_bytes": 1800
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_W.Gruebler-A1151-003-0-1981.txt",
+      "git_blob_sha1": "3873dd97cfa04c659ebb86e4c133b25bc533d790",
+      "sha256": "b34f19f9c6bcf9348b37963e7e3f8916359683eb13ab041eff270f296f764527",
+      "size_bytes": 1223
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_W.Gruebler-A1178-003-0-1972.txt",
+      "git_blob_sha1": "cd4591db89a810196da6d7673298d332de7155f1",
+      "sha256": "7251f0d0ed48362fc4f0cbe16e278e989939127aad0a12d72f5e9760abcba093",
+      "size_bytes": 1521
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_W.R.Arnold-C0018-005-0-1954.txt",
+      "git_blob_sha1": "f19ad819d592b051ef25a42bfaa56ffac0e513c1",
+      "sha256": "9b096eccc00bfbb03b7de11b587b4130adb1346c0096f294440ef90d51deb333",
+      "size_bytes": 2238
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_Wang Tie-Shan-E2095-002-0-2007.txt",
+      "git_blob_sha1": "4803578e61f7805627703d73952fa130f681b4a7",
+      "sha256": "d4b8b4d020988970115bfc05ed36107c3cbc3ec421cf696fe6b2068b79af2196",
+      "size_bytes": 1572
+    },
+    {
+      "path": "d/H-2/d-p/xs/H-2_d-p_H-3_Wang Tie-Shan-E2095-003-0-2007.txt",
+      "git_blob_sha1": "eb69a59e38a3d29ac7a53550b38031a09fdbab9f",
+      "sha256": "1a8e2f416d6b6f3bede6896246507d70be7ea7b5d2f675c7b5fe7bade2b99aaf",
+      "size_bytes": 1577
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_A.Krauss-A0409-006-0-1987.txt",
+      "git_blob_sha1": "b923ad9624e632cdb908e5283e4614d84047b7d1",
+      "sha256": "e663c9711c699faf699637640e4613eff552913f74d1ae71830e97837316a0f4",
+      "size_bytes": 2310
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_A.Krauss-A0409-007-0-1987.txt",
+      "git_blob_sha1": "c60164d044147e166c31fb1424d280e44a7542e1",
+      "sha256": "8c21c1c3a88b4e9c55752955c8117de6177e8cf92b5c376d2681cfd8734badcc",
+      "size_bytes": 1726
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_A.Krauss-A0409-008-0-1987.txt",
+      "git_blob_sha1": "b6f195769c990a23967757cba283eb3c9bf0f9e2",
+      "sha256": "39a1f6bd57999c6b138f3ba6d74da23db2d2c4799acf153688dc0268164e0bb4",
+      "size_bytes": 901
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_D.L.Booth-O2483-004-0-1957.txt",
+      "git_blob_sha1": "e5c2c8112830fa4ce3b775bc1d160ea13e8150b8",
+      "sha256": "43f1bf6da1ca4f73f3859c0bfcab448306edcbcad46666c2799b3d2ff853852f",
+      "size_bytes": 1217
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_D.Lattuada-C2236-002-0-2016.txt",
+      "git_blob_sha1": "14744308f9e64ac68faf2aada2b7b5e3c11faf84",
+      "sha256": "a44f9f6f9344c963811e12093ab8d0ebd5f22ce9092523ef6e55e7d7b95c4d56",
+      "size_bytes": 3159
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_D.Lattuada-C2236-004-0-2016.txt",
+      "git_blob_sha1": "228226d89dea985486e4629c8d281e479e499ade",
+      "sha256": "19c264b3bc49e895d75c22ae1073864cc10f344ae799946d13b615fa9e3c539d",
+      "size_bytes": 1191
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_H.Erramli-D0437-002-0-2005.txt",
+      "git_blob_sha1": "52f156f3976bcf9c3a4f622591737c77c96c4e14",
+      "sha256": "2c33ee2a5357c70352accb60e76c1643d31409e594906395b909968e4fcb0f2d",
+      "size_bytes": 2026
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_J.L.Tuck-A1320-002-0-1952.txt",
+      "git_blob_sha1": "d4ec91949274882cfe3d8d8f6de38092ecb8356d",
+      "sha256": "486ea6edb9f773b7758b078539c7ac66834f9b73e7629c3c7def73aa194af6de",
+      "size_bytes": 1354
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_J.L.Yarnell-C0987-004-0-1953.txt",
+      "git_blob_sha1": "26241b7b6bb3eda1120ca09595c2df1343ac3a19",
+      "sha256": "9e0cc519adcebff018bcfdc5448746d074e3194bbb37db58e7e4fad5b27a66f4",
+      "size_bytes": 904
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_L.Stewart-C0012-005-0-1960.txt",
+      "git_blob_sha1": "7df1da639b5cf6596421b274d10557b7c5f5cc2d",
+      "sha256": "e61eb8f34e8e6928ebc27a3dca66814d4bc2ffa49307e535a65201e91685d06a",
+      "size_bytes": 1207
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_Li Zhichang-S0001-002-0-1977.txt",
+      "git_blob_sha1": "18c45d2eaa7c289b1920ff5f9c47a4a5e9dbdd15",
+      "sha256": "226a5312636d9fc6174a8d4195b28aaad8a3961fd7c9dc991265616a3bd995b5",
+      "size_bytes": 3188
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_M.Aliotta-A0228-002-0-2001.txt",
+      "git_blob_sha1": "602ca739381d701e910435ef35addf7cb3f66ab5",
+      "sha256": "9f4d13b17452b5941ccfe219466d9200587207b530ed7b4d3c14c83c250ffe60",
+      "size_bytes": 4342
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_M.Aliotta-A0228-003-0-2001.txt",
+      "git_blob_sha1": "3583f1bb4fadc1303e35d9f6aeedfecef166d538",
+      "sha256": "e7e41b9021cb325daf40cc5618d9c75ea31c46a768cc07d5fc9431ffbc65dbad",
+      "size_bytes": 2006
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_M.Barbui-C2231-002-0-2013.txt",
+      "git_blob_sha1": "11324ae8def9511cd719453dcd180faf53b950be",
+      "sha256": "a845a7c30a01a07a3353b2703f829416411a0a072938406c82065cc21f17c8c7",
+      "size_bytes": 1370
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_M.Barbui-C2231-003-0-2013.txt",
+      "git_blob_sha1": "9511f449c81e93a10390eb3905e46724a279bd22",
+      "sha256": "f5e39b3e9e1e9f40558334b31e9e652df7904d94ae4487fc0d98c34bc4477f26",
+      "size_bytes": 1376
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_M.La Cognata-O1661-004-0-2005.txt",
+      "git_blob_sha1": "c79562664a57e7d7a7fd4d5e4043f461a77a5bd7",
+      "sha256": "3f1db0a2e160f652ed9c4e2b9c5ceec8b29968545ba572babb20956fd0897672",
+      "size_bytes": 1956
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_M.La Cognata-O1661-005-0-2005.txt",
+      "git_blob_sha1": "dc09a2246f04b2c9e1ffd067ab37db5092355cdd",
+      "sha256": "eb8647cdde1cb2fd6c8e6f3ce5d86bdad0c9b95cdbb19a472543a54ddcc8a4eb",
+      "size_bytes": 1961
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_R.G.Jarvis-A1042-003-0-1953.txt",
+      "git_blob_sha1": "8a0c07abfdb7340a13408486d7316c5c4a463b80",
+      "sha256": "a4288eec5003b5a02d0f08e1257bb756129bcf996d8c14201e1c1456ab005acf",
+      "size_bytes": 1082
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_R.Roy-T0046-004-0-1981.txt",
+      "git_blob_sha1": "4cd2580eb09898870d59c40906874e04e575f8a5",
+      "sha256": "cd2326398c6bca12b5f05e451351e4f3b6674c3e91c1c55dbfdc97df1e707fbd",
+      "size_bytes": 1292
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_S.Engstler-A0411-002-0-1988.txt",
+      "git_blob_sha1": "a09fb09bbd6f9d078e55587317000654adb937a7",
+      "sha256": "d002f9cba716c3ba242baa7ccb564472d8e207f5f8f28071a26e4cb3e36884b1",
+      "size_bytes": 2124
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_S.Engstler-A0411-003-0-1988.txt",
+      "git_blob_sha1": "99576723b43aa25dbd1cae7fc908a5db90c0d260",
+      "sha256": "ae0704a90e108eb85e8a9f7437daa02238ccc7c134fda110d1fe6a3947eb1552",
+      "size_bytes": 1686
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_S.Engstler-A0411-004-0-1988.txt",
+      "git_blob_sha1": "a3b1c89bfe93a48f211eac6b8e839843d6057c5a",
+      "sha256": "0596d54e7b5adbb00c7e5067e14a43e89d8fd7bc27d8720b6f94ea6e938464e9",
+      "size_bytes": 2781
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_U.Schroeder-A1291-002-0-1989.txt",
+      "git_blob_sha1": "c9ee1d1b3c852e096430975c55a7a70291dbf3b1",
+      "sha256": "05527b928f6d4420efe43a4d3b2f9b3139fbeec677c50a524e714867d873afc4",
+      "size_bytes": 4303
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_W.H.Geist-C0594-005-0-1999.txt",
+      "git_blob_sha1": "3e84bfea7121f0ba31d4940113dda817d9f09c45",
+      "sha256": "90c2a6f5772678cd17ed52e3e6a5c2557bf31f8633fc890958a6c620b3e199f5",
+      "size_bytes": 2900
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_W.H.Geist-C0594-007-1-1999.txt",
+      "git_blob_sha1": "1b7551e549effc37527bb829bf3c2b024a1e26b7",
+      "sha256": "09fff18378a6c69c5b47f35e93dcace998d3e004032690560b07846276f177de",
+      "size_bytes": 1951
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_W.H.Geist-C0594-007-2-1999.txt",
+      "git_blob_sha1": "f274fb0a14d537b05d5e52a058c3c2074c272a17",
+      "sha256": "33747f6d3851d4aab1083e1a84b50b2972e635738d48385fd8287ff226144ca1",
+      "size_bytes": 1951
+    },
+    {
+      "path": "d/He-3/d-p/xs/He-3_d-p_He-4_W.R.Arnold-C0018-009-0-1954.txt",
+      "git_blob_sha1": "232215059240814741ceea1e3668554c19a7bf0e",
+      "sha256": "5b44f7fc40ab38d262a8327018bd383f7eb07917745fc77f1d2d6b43e2065466",
+      "size_bytes": 1521
+    },
+    {
+      "path": "h/H-2/h-p/xs/H-2_he3-p_He-4_C.P.Baker-C2718-002-0-1943.txt",
+      "git_blob_sha1": "89b3e535ea9dea132b7f7cdc44662f3e8f6f2275",
+      "sha256": "c30d4c82252788132e02d6b4bbea69e441a531d5f6eaebd501270d669a4f802c",
+      "size_bytes": 1060
+    },
+    {
+      "path": "h/H-2/h-p/xs/H-2_he3-p_He-4_H.Costantini-F0555-002-0-2000.txt",
+      "git_blob_sha1": "38fc5fad3996a895a1cf97427f7df4119e632709",
+      "sha256": "0a48d57ccc27c1a96da8e9ba5b9b2f7fb22c2af244e1f59a047beaecd7f1f77f",
+      "size_bytes": 4880
+    },
+    {
+      "path": "h/H-2/h-p/xs/H-2_he3-p_He-4_P.Prati-A0627-002-0-1994.txt",
+      "git_blob_sha1": "d7501993654f53ca676ba256fb5f656cd23b02df",
+      "sha256": "33a5a9c314245502e1c5a7421f4b5231c70400bea2bd27cf7c68cabfae584997",
+      "size_bytes": 2806
+    },
+    {
+      "path": "h/H-2/h-p/xs/H-2_he3-p_He-4_R.F.Carlton-A1173-002-0-1970.txt",
+      "git_blob_sha1": "061b4d457c9d403620bf65e379b0c95051dfeba8",
+      "sha256": "b2b9053e763b75496eace7fb15d2312b7340319546e035d375ad27c9b4e3c8ff",
+      "size_bytes": 1702
+    },
+    {
+      "path": "h/H-2/h-p/xs/H-2_he3-p_He-4_S.Engstler-A0411-005-0-1988.txt",
+      "git_blob_sha1": "604275cd4cb875b909b5ce23d1383bca655ff878",
+      "sha256": "d44a9f6b068a345c5af5e15e3206f00f9278c1b7948db64fc46ce627afa67887",
+      "size_bytes": 3003
+    },
+    {
+      "path": "h/H-2/h-p/xs/H-2_he3-p_He-4_U.Schroeder-A1291-003-0-1989.txt",
+      "git_blob_sha1": "5551867bc9175f1dc9a2b0b46627d9c538d90871",
+      "sha256": "eb43e2acee4821ce870084c188a49b5b80663e6b45be135ea74e7a5ccba63dbf",
+      "size_bytes": 2773
+    },
+    {
+      "path": "h/H-2/h-p/xs/H-2_he3-p_He-4_W.E.Kunz-A1065-003-1-1955.txt",
+      "git_blob_sha1": "965a76ffb8d2a3990eb8f30514b8bda778d3cf43",
+      "sha256": "a3ba7df6ca8ffda3061c153604df11a22c6ba181094918918a5033a3f772bd6d",
+      "size_bytes": 2619
+    },
+    {
+      "path": "h/H-2/h-p/xs/H-2_he3-p_He-4_W.E.Kunz-A1065-003-2-1955.txt",
+      "git_blob_sha1": "cd5f3001493f672d131c016cb91a09b1326c1a24",
+      "sha256": "32a0cb07c94758dab5f55cf1efbff2545b9c1bbcb861aa144a7c7442217962c9",
+      "size_bytes": 2619
+    },
+    {
+      "path": "h/H-2/h-p/xs/H-2_he3-p_He-4_W.Moller-A1185-002-0-1980.txt",
+      "git_blob_sha1": "71fc9e6b1a3bb66db3ebddfbc23ceab11b552f28",
+      "sha256": "b67b60a4ff3695811dc3dbd4b0b76b2947aa675359aa5bd50e6c4b2bba2fe2fd",
+      "size_bytes": 2224
+    }
+  ]
+}

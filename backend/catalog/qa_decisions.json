@@ -1,0 +1,88 @@
+{
+  "description": "Curated, reviewable decisions about EXFOR data sets. 'exfor' matches an entry (C2236), a subentry (C2236-003) or a full entry-subentry-pointer id. A table that the automatic consistency check flags (median deviation from ENDF/B-VIII.0 beyond the threshold) must have a decision here, 'keep' or 'exclude', with the evidence. Data are never rescaled or edited, only kept or excluded.",
+  "consistency_flag_threshold_dex": 0.3,
+  "decisions": [
+    {
+      "exfor": "C2236",
+      "action": "exclude",
+      "reason": "Laser-induced plasma measurement: the S-factor is inferred from fusion yields of a laser-heated cluster plasma at effective energies, not measured as a beam–target cross-section at a defined energy. Different measurement definition from the training data.",
+      "evidence": "EXFOR C2236001: FACILITY (LASER,1USATEX); TITLE 'Model-independent determination of the astrophysical S factor in laser-induced fusion plasmas' (Lattuada et al., Phys. Rev. C 93, 045808, 2016).",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "C2236-003",
+      "action": "exclude",
+      "reason": "Unit inconsistency in the compilation: values are about 10³ times every other D(d,n)³He measurement and ENDF/B-VIII.0, consistent with keV·b being labelled MeV·b. Not rescaled, because the correct unit cannot be confirmed from the entry.",
+      "evidence": "EXFOR C2236003 DATA unit B*MEV with values 36.8–66.7 at E_cm ≈ 20–22 keV; the D(d,n)³He S-factor at these energies is ≈ 0.055 MeV·b.",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "O1661",
+      "action": "exclude",
+      "reason": "Indirect Trojan-horse determination: a bare-nucleus S-factor deduced from the three-body reaction ⁶Li(³He,αp)⁴He and normalised to direct data. It is not a direct cross-section measurement.",
+      "evidence": "EXFOR O1661001: ANALYSIS (TROJA) Reaction Li-6(He-3,A+p)He-4 was used; TITLE 'Bare-nucleus astrophysical factor of the He-3(d,p)He-4 ...' (La Cognata et al., Phys. Rev. C 72, 065802, 2005).",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "A1042-003",
+      "action": "keep",
+      "reason": "Flagged by the consistency check (3 points, median 0.31 dex below ENDF/B-VIII.0), but there is no evidence of a compilation or unit error. Kept as a genuine, if discrepant, early measurement; excluding it only because it disagrees with the evaluation would bias the later comparison with that evaluation. Grouped cross-validation isolates its influence.",
+      "evidence": "EXFOR A1042003: (2-HE-3(D,P)2-HE-4,,SIG), units MEV/MB consistent with the values; photographic-plate detection, calorimetric beam-current measurement (Jarvis & Roaf, Proc. R. Soc. A 218, 432, 1953). The companion D–T subentry A1042-002 from the same experiment agrees with ENDF/B-VIII.0 (median +0.07 dex).",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "C0025",
+      "action": "exclude",
+      "reason": "Double compilation: all 7 points of this table reappear, with identical cross-sections, in the later publication of the same Oxford group (Davenport et al. 1953, EXFOR A1152-002). Keeping both would count one measurement twice and could put the two copies in different cross-validation folds.",
+      "evidence": "Cross-entry overlap check: 7/7 points match A1152-002 (lab energy 14.5/14.5, 16.9/16.94, 19.4/19.44, 24.2/24.24, 29.0/29.01, 33.8/33.75, 38.6/38.6 keV; σ identical to the printed digits, e.g. 7.17e-05 and 2.52e-04 b). Both entries: institute 2UK OXF (Moffatt et al., Proc. R. Soc. A 212, 220, 1952; Davenport et al., Proc. R. Soc. A 216, 66, 1953).",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "A1076-008",
+      "action": "exclude",
+      "reason": "Not independent of Wenzel & Whaling (1952): 4 of its 9 values equal that measurement's to three significant figures at matching energies, which indicates a shared normalisation or values taken from it. The independent content cannot be separated without the paper, so the table is excluded to avoid a correlated duplicate across cross-validation folds.",
+      "evidence": "Cross-entry overlap check against A1155-002: 349/350 keV 48.1/48.1 mb, 399.5/400 keV 52.3/52.3 mb, 448.5/450 keV 55.9/55.8 mb, 499/500 keV 59.0/59.0 mb. EXFOR A1076008: (1-H-2(D,P)1-H-3,,SIG), Table 3 of Ying et al., Nucl. Phys. A 206, 481 (1973); institute 1USAABD. A1155: Wenzel & Whaling 1952, institute 1USACAL.",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "A1172-003",
+      "action": "keep",
+      "overlap_with": ["S0025-004"],
+      "reason": "Coincidental agreement of two independent measurements near the flat top of the D–T cross-section, not a double compilation.",
+      "evidence": "Only 2 of 42/44 points are near-identical: lab energy 86.7/87.2 keV, σ 4.51/4.49 b; 93.1/92.9 keV, 4.77/4.75 b. Different laboratories and decades: Balabanov 1957 (4RUSLEB) and 'The First Research Group' 1985 (3CPRIMP).",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "A1168-002",
+      "action": "keep",
+      "overlap_with": ["C0024-003", "S0025-002"],
+      "reason": "Coincidences of coarsely rounded values (2–3 significant figures) at round energies, between independent laboratories. Not double compilations.",
+      "evidence": "Davidenko 1957 (4RUSKUR) vs McNeill 1951 (2UK OXF): 120 keV 0.019/0.019 b, 160 keV 0.026/0.026 b (2 of 4 McNeill points). Vs 'The First Research Group' 1985 (3CPRIMP): 30/30.3 keV 1.23e-3/1.23e-3 b, 90/90.2 keV 0.014/0.01405 b (2 of 55 points).",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "C0109-005",
+      "action": "keep",
+      "overlap_with": ["S0025-002"],
+      "reason": "Two precise, independent measurements that agree within 0.3 % at two energies. Agreement, not duplication.",
+      "evidence": "Brown & Jarmie 1990 (1USALAS) vs 'The First Research Group' 1985 (3CPRIMP): 69.91/69.9 keV 9.237e-3/9.23e-3 b, 89.91/90.2 keV 1.408e-2/1.405e-2 b; 2 of 11 and 55 points.",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "A1320-002",
+      "action": "keep",
+      "overlap_with": ["A0627-002"],
+      "reason": "Coincidental agreement at two points between experiments 42 years apart at different laboratories.",
+      "evidence": "Tuck 1952 (1USALAS) vs Prati 1994 (2ITYITY): σ 1.09e-4/1.09e-4 b and 5.10e-4/5.106e-4 b at E_cm ≈ 21 and 27 keV; 2 of 7 and 27 points.",
+      "decided": "2026-12-01"
+    },
+    {
+      "exfor": "A0411-004",
+      "action": "keep",
+      "overlap_with": ["A1291-002"],
+      "reason": "Two near-identical points (0.3 % in σ, 0.8 % in energy) from the same Münster group, possibly shared data. Both points lie at E_cm ≈ 6.5 and 8.3 keV, below the 10 keV training window, so they cannot affect training. Both data sets are kept for display.",
+      "evidence": "Engstler 1988 (2GERMST) vs Schroeder 1989 (2GERMST): lab energy 10.89/10.8 keV, σ 5.605e-7/5.59e-7 b; 13.77/13.7 keV, 4.367e-6/4.379e-6 b; 2 of 26 and 47 points.",
+      "decided": "2026-12-01"
+    }
+  ]
+}

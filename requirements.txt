@@ -1,0 +1,10 @@
+# FusionML Explorer: runtime dependencies (exact pins for reproducibility).
+# Tested with Python 3.13.7 on Windows 11.
+fastapi==0.165.0
+uvicorn==0.55.0
+pydantic==2.14.4
+numpy==2.3.3
+pandas==2.3.3
+scipy==1.16.2          # also supplies the CODATA 2022 constants (scipy.constants)
+scikit-learn==1.7.2
+joblib==1.5.2

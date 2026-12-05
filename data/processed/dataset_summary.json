@@ -1,0 +1,278 @@
+{
+  "generated_at_utc": "2026-12-01T01:14:14+00:00",
+  "pipeline_version": "1.0",
+  "sources": [
+    {
+      "id": "ame2020",
+      "version": "AME2020 (file dated 3 Mar 2021)",
+      "sha256": "e8599c6d7f724fac91934e59f1b9de8fb8f63e820f4b39456b790665ed2a3307",
+      "details": {},
+      "retrieved_at_utc": "2026-11-30T16:54:53+00:00"
+    },
+    {
+      "id": "endf_b8_deuterons",
+      "version": "ENDF/B-VIII.0 (NNDC zip, Last-Modified 15 Mar 2024)",
+      "sha256": "4750f3de663c6c5faa671486b4fce6a9915a84396da5233ab636a702f2c8a236",
+      "details": {
+        "extracted": [
+          {
+            "member": "ENDF-B-VIII.0_deuterons/d-001_H_002.endf",
+            "path": "data/raw/endf-b-viii.0/deuterons/d-001_H_002.endf",
+            "sha256": "49025dd6314dbf2826f33caf5d726a6e8da16f1a745b93f13e33bebdbf97e925",
+            "size_bytes": 46360
+          },
+          {
+            "member": "ENDF-B-VIII.0_deuterons/d-001_H_003.endf",
+            "path": "data/raw/endf-b-viii.0/deuterons/d-001_H_003.endf",
+            "sha256": "cad74baaed3e21f4ae80cbc53560032734284de298ac0ff45dad07b4f77b2063",
+            "size_bytes": 76000
+          },
+          {
+            "member": "ENDF-B-VIII.0_deuterons/d-002_He_003.endf",
+            "path": "data/raw/endf-b-viii.0/deuterons/d-002_He_003.endf",
+            "sha256": "f347192f43356f8975efb664f92ce6a9051cacc755793f96debd8caf977238bd",
+            "size_bytes": 45524
+          }
+        ]
+      },
+      "retrieved_at_utc": "2026-12-01T00:56:56+00:00"
+    },
+    {
+      "id": "exfortables",
+      "version": "exfortables_py commit f9c2d73f (tables dated 2026-09-07)",
+      "sha256": null,
+      "details": {
+        "repo": "IAEA-NDS/exfortables_py",
+        "commit": "f9c2d73f780b576cf1276b8e4018fddd1430fee8",
+        "paths": [
+          "d/H-3/d-n/xs",
+          "t/H-2/t-n/xs",
+          "d/H-2/d-n/xs",
+          "d/H-2/d-p/xs",
+          "d/He-3/d-p/xs",
+          "h/H-2/h-p/xs"
+        ],
+        "file_count": 154,
+        "files_manifest": "data/metadata/exfortables_files.json"
+      },
+      "retrieved_at_utc": "2026-12-01T00:58:01+00:00"
+    }
+  ],
+  "units": {
+    "E_cm": "keV",
+    "sigma": "b",
+    "S": "keV·b",
+    "S_definition": "S = σ·E·exp(√(E_G/E)), E_G = 2μc²(παZ₁Z₂)²"
+  },
+  "training_window_policy": {
+    "min_E_cm_keV": 10,
+    "max_E_cm": "lowest multi-body breakup threshold, computed from AME2020 masses",
+    "rationale": "Below 10 keV, laboratory data include electron-screening enhancement (Assenbaum et al., 1987). Above the breakup threshold, three-body channels open and the meaning of a two-body cross-section measurement becomes ambiguous. See docs/BLUEPRINT.md section 4.4."
+  },
+  "reactions": {
+    "dt": {
+      "notation": "³H(d,n)⁴He",
+      "training_window_keV": [
+        10.0,
+        2224.5662308323517
+      ],
+      "window_upper_edge_channel": "³H(d,np)³H",
+      "tables_total": 33,
+      "tables_included": 24,
+      "tables_excluded_by_rule": {
+        "T2": 8,
+        "T3": 1
+      },
+      "points_valid": 315,
+      "training_points": 273,
+      "training_entries": 15,
+      "training_E_cm_keV_range": [
+        10.433305104925239,
+        2098.185777859726
+      ],
+      "training_fraction_with_uncertainty": 0.5787545787545788,
+      "duplicates_removed": 25
+    },
+    "dd_n": {
+      "notation": "²H(d,n)³He",
+      "training_window_keV": [
+        10.0,
+        2224.5662308323517
+      ],
+      "window_upper_edge_channel": "²H(d,np)²H",
+      "tables_total": 40,
+      "tables_included": 28,
+      "tables_excluded_by_rule": {
+        "T2": 9,
+        "T6": 1,
+        "T3": 2
+      },
+      "points_valid": 281,
+      "training_points": 208,
+      "training_entries": 15,
+      "training_E_cm_keV_range": [
+        10.149986268061184,
+        1999.4671250283318
+      ],
+      "training_fraction_with_uncertainty": 0.4423076923076923,
+      "duplicates_removed": 13
+    },
+    "dd_p": {
+      "notation": "²H(d,p)³H",
+      "training_window_keV": [
+        10.0,
+        2224.5662308323517
+      ],
+      "window_upper_edge_channel": "²H(d,np)²H",
+      "tables_total": 45,
+      "tables_included": 34,
+      "tables_excluded_by_rule": {
+        "T6": 2,
+        "T2": 7,
+        "T3": 2
+      },
+      "points_valid": 562,
+      "training_points": 312,
+      "training_entries": 20,
+      "training_E_cm_keV_range": [
+        10.004486658999667,
+        1519.6921720576029
+      ],
+      "training_fraction_with_uncertainty": 0.592948717948718,
+      "duplicates_removed": 21
+    },
+    "d3he": {
+      "notation": "³He(d,p)⁴He",
+      "training_window_keV": [
+        10.0,
+        1460.7644497755246
+      ],
+      "window_upper_edge_channel": "³He(d,2p)³H",
+      "tables_total": 36,
+      "tables_included": 29,
+      "tables_excluded_by_rule": {
+        "T6": 3,
+        "T2": 2,
+        "T3": 2
+      },
+      "points_valid": 524,
+      "training_points": 410,
+      "training_entries": 17,
+      "training_E_cm_keV_range": [
+        10.1,
+        863.2461535707989
+      ],
+      "training_fraction_with_uncertainty": 0.4975609756097561,
+      "duplicates_removed": 1
+    }
+  },
+  "totals": {
+    "tables": 154,
+    "tables_included": 115,
+    "points_valid": 1682,
+    "training_points": 1203,
+    "training_entries": 54
+  },
+  "exclusions_by_reason": {
+    "not experimental: EXFOR data type EVAL": 10,
+    "not experimental: EXFOR data type DERIV": 16,
+    "modifier AV: averaged or differential quantity, not a pointwise cross-section": 3,
+    "Laser-induced plasma measurement: the S-factor is inferred from fusion yields of a laser-heated cluster plasma at effective energies, not measured as a beam–target cross-section at a defined energy. Different measurement definition from the training data. Unit inconsistency in the compilation: values are about 10³ times every other D(d,n)³He measurement and ENDF/B-VIII.0, consistent with keV·b being labelled MeV·b. Not rescaled, because the correct unit cannot be confirmed from the entry.": 1,
+    "modifier SFC/AV: averaged or differential quantity, not a pointwise cross-section": 2,
+    "Not independent of Wenzel & Whaling (1952): 4 of its 9 values equal that measurement's to three significant figures at matching energies, which indicates a shared normalisation or values taken from it. The independent content cannot be separated without the paper, so the table is excluded to avoid a correlated duplicate across cross-validation folds.": 1,
+    "Double compilation: all 7 points of this table reappear, with identical cross-sections, in the later publication of the same Oxford group (Davenport et al. 1953, EXFOR A1152-002). Keeping both would count one measurement twice and could put the two copies in different cross-validation folds.": 1,
+    "modifier D4PI: averaged or differential quantity, not a pointwise cross-section": 1,
+    "Indirect Trojan-horse determination: a bare-nucleus S-factor deduced from the three-body reaction ⁶Li(³He,αp)⁴He and normalised to direct data. It is not a direct cross-section measurement.": 2,
+    "modifier MXW: averaged or differential quantity, not a pointwise cross-section": 1,
+    "Laser-induced plasma measurement: the S-factor is inferred from fusion yields of a laser-heated cluster plasma at effective energies, not measured as a beam–target cross-section at a defined energy. Different measurement definition from the training data.": 1
+  },
+  "review": {
+    "flag_threshold_dex": 0.3,
+    "cross_entry_overlap_rule": "≥2 points with |ΔE|/E ≤ 0.01 and |Δσ|/σ ≤ 0.005",
+    "flagged_tables": [
+      "A1172-003-0",
+      "S0025-004-0",
+      "A1168-002-0",
+      "C0024-003-1",
+      "C0109-005-1",
+      "S0025-002-0",
+      "C2236-003-0",
+      "A1042-003-0",
+      "A1320-002-0",
+      "A0411-004-0",
+      "A0627-002-0",
+      "A1291-002-0"
+    ],
+    "unreviewed_flagged_tables": []
+  },
+  "splits": {
+    "method": "StratifiedGroupKFold(n_splits=5, shuffle=True), groups = EXFOR entry, stratified by reaction",
+    "seed": 54,
+    "entries_per_fold": {
+      "0": 14,
+      "1": 12,
+      "2": 9,
+      "3": 12,
+      "4": 7
+    },
+    "points_per_fold": {
+      "0": 253,
+      "1": 264,
+      "2": 223,
+      "3": 203,
+      "4": 260
+    },
+    "fold_size_max_min_ratio": 1.3,
+    "seed_selection": "most even fold sizes among seeds 0–199 that put every reaction in every fold",
+    "points_per_fold_and_reaction": {
+      "0": {
+        "d3he": 51,
+        "dd_n": 56,
+        "dd_p": 60,
+        "dt": 86
+      },
+      "1": {
+        "d3he": 91,
+        "dd_n": 7,
+        "dd_p": 71,
+        "dt": 95
+      },
+      "2": {
+        "d3he": 8,
+        "dd_n": 91,
+        "dd_p": 72,
+        "dt": 52
+      },
+      "3": {
+        "d3he": 103,
+        "dd_n": 15,
+        "dd_p": 69,
+        "dt": 16
+      },
+      "4": {
+        "d3he": 157,
+        "dd_n": 39,
+        "dd_p": 40,
+        "dt": 24
+      }
+    }
+  },
+  "stage1_probe_reproduction": {
+    "dt": {
+      "entries": 11,
+      "points": 235
+    },
+    "dd_n": {
+      "entries": 16,
+      "points": 252
+    },
+    "dd_p": {
+      "entries": 22,
+      "points": 337
+    },
+    "d3he": {
+      "entries": 19,
+      "points": 471
+    }
+  }
+}

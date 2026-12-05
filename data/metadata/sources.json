@@ -1,0 +1,84 @@
+{
+  "generated_by": "scripts/fetch_data.py",
+  "sources": [
+    {
+      "id": "ame2020",
+      "title": "AME2020 atomic mass table (mass_1.mas20.txt)",
+      "url": "https://www-nds.iaea.org/amdc/ame2020/mass_1.mas20.txt",
+      "path": "data/raw/ame2020/mass_1.mas20.txt",
+      "sha256": "e8599c6d7f724fac91934e59f1b9de8fb8f63e820f4b39456b790665ed2a3307",
+      "size_bytes": 472648,
+      "version": "AME2020 (file dated 3 Mar 2021)",
+      "data_type": "mass evaluation",
+      "license": "Public; cite Huang et al. (2021) and Wang et al. (2021)",
+      "citation": "Wang, Huang, Kondev, Audi & Naimi (2021), Chinese Physics C 45, 030003",
+      "retrieved_at_utc": "2026-11-30T16:54:53+00:00",
+      "action": "verified-existing",
+      "details": {}
+    },
+    {
+      "id": "endf_b8_deuterons",
+      "title": "ENDF/B-VIII.0 incident-deuteron sublibrary",
+      "url": "https://www.nndc.bnl.gov/endf-b8.0/zips/ENDF-B-VIII.0_deuterons.zip",
+      "path": "data/raw/endf-b-viii.0/ENDF-B-VIII.0_deuterons.zip",
+      "sha256": "4750f3de663c6c5faa671486b4fce6a9915a84396da5233ab636a702f2c8a236",
+      "size_bytes": 1497854,
+      "version": "ENDF/B-VIII.0 (NNDC zip, Last-Modified 15 Mar 2024)",
+      "data_type": "evaluated",
+      "license": "U.S. DOE / NNDC public nuclear data",
+      "citation": "Brown et al. (2018), Nuclear Data Sheets 148, 1",
+      "retrieved_at_utc": "2026-12-01T00:56:56+00:00",
+      "action": "downloaded",
+      "details": {
+        "extracted": [
+          {
+            "member": "ENDF-B-VIII.0_deuterons/d-001_H_002.endf",
+            "path": "data/raw/endf-b-viii.0/deuterons/d-001_H_002.endf",
+            "sha256": "49025dd6314dbf2826f33caf5d726a6e8da16f1a745b93f13e33bebdbf97e925",
+            "size_bytes": 46360
+          },
+          {
+            "member": "ENDF-B-VIII.0_deuterons/d-001_H_003.endf",
+            "path": "data/raw/endf-b-viii.0/deuterons/d-001_H_003.endf",
+            "sha256": "cad74baaed3e21f4ae80cbc53560032734284de298ac0ff45dad07b4f77b2063",
+            "size_bytes": 76000
+          },
+          {
+            "member": "ENDF-B-VIII.0_deuterons/d-002_He_003.endf",
+            "path": "data/raw/endf-b-viii.0/deuterons/d-002_He_003.endf",
+            "sha256": "f347192f43356f8975efb664f92ce6a9051cacc755793f96debd8caf977238bd",
+            "size_bytes": 45524
+          }
+        ]
+      }
+    },
+    {
+      "id": "exfortables",
+      "title": "EXFOR experimental cross-section tables (IAEA-NDS exfortables_py)",
+      "url": "https://github.com/IAEA-NDS/exfortables_py",
+      "path": "data/raw/exfortables_py",
+      "sha256": null,
+      "size_bytes": 340222,
+      "version": "exfortables_py commit f9c2d73f (tables dated 2026-09-07)",
+      "data_type": "experimental",
+      "license": "CC BY-SA 4.0 (IAEA Nuclear Data Section)",
+      "citation": "IAEA-NDS exfortables_py; EXFOR: Otuka et al. (2014), Nuclear Data Sheets 120, 272",
+      "retrieved_at_utc": "2026-12-01T00:58:01+00:00",
+      "action": "downloaded",
+      "details": {
+        "repo": "IAEA-NDS/exfortables_py",
+        "commit": "f9c2d73f780b576cf1276b8e4018fddd1430fee8",
+        "paths": [
+          "d/H-3/d-n/xs",
+          "t/H-2/t-n/xs",
+          "d/H-2/d-n/xs",
+          "d/H-2/d-p/xs",
+          "d/He-3/d-p/xs",
+          "h/H-2/h-p/xs"
+        ],
+        "file_count": 154,
+        "files_manifest": "data/metadata/exfortables_files.json"
+      }
+    }
+  ]
+}

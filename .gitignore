@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Downloaded source data: fetched and checksummed by scripts/fetch_data.py (Stage 5), not committed
+data/raw/*
+!data/raw/.gitkeep
+
+# Trained model artifacts are rebuilt by scripts/train.py (Stage 6); the model card and evaluation are kept
+models/*.joblib
+models/evaluation/train_log.txt
+
+# Local environment / editor
+.env
+*.log
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Test and lint artifacts
+.coverage
+.coverage.*
+htmlcov/
+.ruff_cache/
+node_modules/

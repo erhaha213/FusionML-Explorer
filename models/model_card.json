@@ -1,0 +1,417 @@
+{
+  "format_version": 1,
+  "model_name": "FusionML S-factor regressor",
+  "model_version": "1.0.0",
+  "model_type": "Gaussian process in log E per reaction (GaussianProcessRegressor inside PerReactionRegressor)",
+  "selected_candidate": "M6",
+  "selected_candidate_name": "Gaussian process in log E per reaction",
+  "hyperparameters": {},
+  "fitted_components": {
+    "d3he": {
+      "model": "1.74**2 * RBF(length_scale=0.274) + WhiteKernel(noise_level=0.057)",
+      "noise_sd_dex": 0.041928738504516394,
+      "length_scale_log10E": 0.27357200917475205
+    },
+    "dd_n": {
+      "model": "2.01**2 * RBF(length_scale=1.25) + WhiteKernel(noise_level=0.0324)",
+      "noise_sd_dex": 0.03757694331335999,
+      "length_scale_log10E": 1.2529286895239795
+    },
+    "dd_p": {
+      "model": "2.34**2 * RBF(length_scale=0.929) + WhiteKernel(noise_level=0.0813)",
+      "noise_sd_dex": 0.041282595800275566,
+      "length_scale_log10E": 0.9294073634615759
+    },
+    "dt": {
+      "model": "1.54**2 * RBF(length_scale=0.431) + WhiteKernel(noise_level=0.0127)",
+      "noise_sd_dex": 0.052288655767665816,
+      "length_scale_log10E": 0.4306785173105064
+    }
+  },
+  "target": "log10 S(E_cm), S in keV·b; σ(E) = S/E·exp(−√(E_G/E))",
+  "features": [
+    "log10_E_keV"
+  ],
+  "descriptors": {
+    "dt": {
+      "reaction_id": "dt",
+      "notation": "³H(d,n)⁴He",
+      "Z1Z2": 1,
+      "reduced_mass_u": 1.2073585296059213,
+      "q_value_MeV": 17.589299889519292,
+      "compound_Z": 2,
+      "compound_A": 5,
+      "ejectile_is_neutron": 1,
+      "gamow_energy_keV": 1182.1613720913883,
+      "coulomb_scale_keV": 444.07649418786923,
+      "projectile": "H-2",
+      "target": "H-3",
+      "projectile_mass_MeV": 1875.612945841067,
+      "target_mass_MeV": 2808.921137565935,
+      "window_min_keV": 10.0,
+      "window_max_keV": 2224.5662308323517
+    },
+    "dd_n": {
+      "reaction_id": "dd_n",
+      "notation": "²H(d,n)³He",
+      "Z1Z2": 1,
+      "reduced_mass_u": 1.0067766067174493,
+      "q_value_MeV": 3.268908855546238,
+      "compound_Z": 2,
+      "compound_A": 4,
+      "ejectile_is_neutron": 1,
+      "gamow_energy_keV": 985.7655249887383,
+      "coulomb_scale_keV": 476.2085909339374,
+      "projectile": "H-2",
+      "target": "H-2",
+      "projectile_mass_MeV": 1875.612945841067,
+      "target_mass_MeV": 1875.612945841067,
+      "window_min_keV": 10.0,
+      "window_max_keV": 2224.5662308323517
+    },
+    "dd_p": {
+      "reaction_id": "dd_p",
+      "notation": "²H(d,p)³H",
+      "Z1Z2": 1,
+      "reduced_mass_u": 1.0067766067174493,
+      "q_value_MeV": 4.0326638343791,
+      "compound_Z": 2,
+      "compound_A": 4,
+      "ejectile_is_neutron": 0,
+      "gamow_energy_keV": 985.7655249887383,
+      "coulomb_scale_keV": 476.2085909339374,
+      "projectile": "H-2",
+      "target": "H-2",
+      "projectile_mass_MeV": 1875.612945841067,
+      "target_mass_MeV": 1875.612945841067,
+      "window_min_keV": 10.0,
+      "window_max_keV": 2224.5662308323517
+    },
+    "d3he": {
+      "reaction_id": "d3he",
+      "notation": "³He(d,p)⁴He",
+      "Z1Z2": 2,
+      "reduced_mass_u": 1.2072673887784289,
+      "q_value_MeV": 18.35305486835133,
+      "compound_Z": 3,
+      "compound_A": 5,
+      "ejectile_is_neutron": 0,
+      "gamow_energy_keV": 4728.2885333665545,
+      "coulomb_scale_keV": 888.1529883757385,
+      "projectile": "H-2",
+      "target": "He-3",
+      "projectile_mass_MeV": 1875.612945841067,
+      "target_mass_MeV": 2808.391607838732,
+      "window_min_keV": 10.0,
+      "window_max_keV": 1460.7644497755246
+    }
+  },
+  "conformal": {
+    "method": "grouped split-conformal on out-of-fold residuals, per reaction; coverage cross-validated over the 5 grouped folds",
+    "tolerance": 0.05,
+    "reactions": {
+      "d3he": {
+        "levels": {
+          "0.68": {
+            "half_width_dex": 0.03674411819330148,
+            "cv_coverage": 0.6902439024390243,
+            "within_tolerance": true
+          },
+          "0.90": {
+            "half_width_dex": 0.06352284398474684,
+            "cv_coverage": 0.9048780487804878,
+            "within_tolerance": true
+          }
+        },
+        "validated": true,
+        "n_calibration": 410
+      },
+      "dd_n": {
+        "levels": {
+          "0.68": {
+            "half_width_dex": 0.050363346874748194,
+            "cv_coverage": 0.6923076923076923,
+            "within_tolerance": true
+          },
+          "0.90": {
+            "half_width_dex": 0.06881694173129427,
+            "cv_coverage": 0.9086538461538461,
+            "within_tolerance": true
+          }
+        },
+        "validated": true,
+        "n_calibration": 208
+      },
+      "dd_p": {
+        "levels": {
+          "0.68": {
+            "half_width_dex": 0.040444465583906686,
+            "cv_coverage": 0.6923076923076923,
+            "within_tolerance": true
+          },
+          "0.90": {
+            "half_width_dex": 0.06534787394595543,
+            "cv_coverage": 0.8653846153846154,
+            "within_tolerance": true
+          }
+        },
+        "validated": true,
+        "n_calibration": 312
+      },
+      "dt": {
+        "levels": {
+          "0.68": {
+            "half_width_dex": 0.056434640037532624,
+            "cv_coverage": 0.663003663003663,
+            "within_tolerance": true
+          },
+          "0.90": {
+            "half_width_dex": 0.1117657463452657,
+            "cv_coverage": 0.8901098901098901,
+            "within_tolerance": true
+          }
+        },
+        "validated": true,
+        "n_calibration": 273
+      }
+    }
+  },
+  "selection": {
+    "selected": "M6",
+    "best_by_mae": "M6",
+    "one_se_limit": 0.038981812751139,
+    "per_candidate": {
+      "M0": {
+        "mean_fold_mae": 0.20058209143956213,
+        "se_fold_mae": 0.027043605789767475
+      },
+      "M1": {
+        "mean_fold_mae": 0.05632533570379263,
+        "se_fold_mae": 0.009896502566322999
+      },
+      "M2": {
+        "mean_fold_mae": 0.04560566787211826,
+        "se_fold_mae": 0.0035522593193904268
+      },
+      "M3": {
+        "mean_fold_mae": 0.043527537658414606,
+        "se_fold_mae": 0.003569850926031236
+      },
+      "M4": {
+        "mean_fold_mae": 0.03972271613715097,
+        "se_fold_mae": 0.0029601582836657095
+      },
+      "M5": {
+        "mean_fold_mae": 0.04038784011580805,
+        "se_fold_mae": 0.004230500479242531
+      },
+      "M6": {
+        "mean_fold_mae": 0.037053218879365524,
+        "se_fold_mae": 0.0019285938717734782
+      }
+    },
+    "rule_applied": "Lowest mean outer-fold MAE is M6 (0.0371 ± 0.0019 dex). Smooth candidates within one standard error: M6; selected M6."
+  },
+  "cv_metrics": {
+    "overall": {
+      "n": 1203,
+      "mae_dex": 0.03735158365190836,
+      "rmse_dex": 0.05254131628738774,
+      "bias_dex": 0.002986881475466985,
+      "r2_log10_S": 0.9976501300475223,
+      "typical_factor": 1.089811995003922,
+      "median_abs_pct_error_sigma": 6.607077530068106,
+      "uncertainty_normalised": {
+        "n_with_uncertainty": 639,
+        "mean_z2": 829.8248658650039,
+        "median_abs_z": 1.6745892982856605,
+        "fraction_abs_z_below_1": 0.30359937402190923,
+        "fraction_abs_z_below_2": 0.5852895148669797
+      }
+    },
+    "fold_mae_dex": [
+      0.04187916191234057,
+      0.040408102732562935,
+      0.031564225754412194,
+      0.033961953237895436,
+      0.0374526507596165
+    ],
+    "mean_fold_mae_dex": 0.037053218879365524,
+    "se_fold_mae_dex": 0.0019285938717734782,
+    "per_reaction": {
+      "d3he": {
+        "n": 410,
+        "mae_dex": 0.03275899873250449,
+        "rmse_dex": 0.047558558675846484,
+        "bias_dex": 0.004115715935176222,
+        "r2_log10_S": 0.9266805897594679,
+        "typical_factor": 1.078348152817172,
+        "median_abs_pct_error_sigma": 5.317586965419762,
+        "uncertainty_normalised": {
+          "n_with_uncertainty": 204,
+          "mean_z2": 20.284758468795733,
+          "median_abs_z": 1.7836767757177634,
+          "fraction_abs_z_below_1": 0.22058823529411764,
+          "fraction_abs_z_below_2": 0.5637254901960784
+        }
+      },
+      "dd_n": {
+        "n": 208,
+        "mae_dex": 0.04056816314695572,
+        "rmse_dex": 0.050167282536218105,
+        "bias_dex": -0.013467564569652691,
+        "r2_log10_S": 0.9423202544450514,
+        "typical_factor": 1.097913595878088,
+        "median_abs_pct_error_sigma": 8.612965800774191,
+        "uncertainty_normalised": {
+          "n_with_uncertainty": 92,
+          "mean_z2": 51.26094918792384,
+          "median_abs_z": 1.8034340301679057,
+          "fraction_abs_z_below_1": 0.29347826086956524,
+          "fraction_abs_z_below_2": 0.5434782608695652
+        }
+      },
+      "dd_p": {
+        "n": 312,
+        "mae_dex": 0.0345328810920466,
+        "rmse_dex": 0.046506382182113074,
+        "bias_dex": 0.0025425010656405433,
+        "r2_log10_S": 0.8968462287407806,
+        "typical_factor": 1.082761689549128,
+        "median_abs_pct_error_sigma": 6.330642136447406,
+        "uncertainty_normalised": {
+          "n_with_uncertainty": 185,
+          "mean_z2": 2.886079112221399,
+          "median_abs_z": 1.1345203547741058,
+          "fraction_abs_z_below_1": 0.43783783783783786,
+          "fraction_abs_z_below_2": 0.7675675675675676
+        }
+      },
+      "dt": {
+        "n": 273,
+        "mae_dex": 0.045019519478511315,
+        "rmse_dex": 0.06617084139847855,
+        "bias_dex": 0.014336146445320302,
+        "r2_log10_S": 0.9796170478260037,
+        "typical_factor": 1.109224668533454,
+        "median_abs_pct_error_sigma": 6.2979192608277,
+        "uncertainty_normalised": {
+          "n_with_uncertainty": 158,
+          "mean_z2": 3296.6459911332486,
+          "median_abs_z": 2.8855902238586983,
+          "fraction_abs_z_below_1": 0.25949367088607594,
+          "fraction_abs_z_below_2": 0.4240506329113924
+        }
+      }
+    }
+  },
+  "trained_at_utc": "2026-12-01T02:51:55+00:00",
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.3.3",
+    "scipy": "1.16.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2"
+  },
+  "dataset": {
+    "path": "data/processed/sfactor_dataset.csv",
+    "sha256": "21133ec30adfa105803b79a6b1ece1303f9679d60a1ff29a11c45b3d6ff37d50",
+    "training_points": 1203,
+    "training_experiments": 54,
+    "sources": [
+      {
+        "id": "ame2020",
+        "version": "AME2020 (file dated 3 Mar 2021)",
+        "sha256": "e8599c6d7f724fac91934e59f1b9de8fb8f63e820f4b39456b790665ed2a3307",
+        "details": {},
+        "retrieved_at_utc": "2026-11-30T16:54:53+00:00"
+      },
+      {
+        "id": "endf_b8_deuterons",
+        "version": "ENDF/B-VIII.0 (NNDC zip, Last-Modified 15 Mar 2024)",
+        "sha256": "4750f3de663c6c5faa671486b4fce6a9915a84396da5233ab636a702f2c8a236",
+        "details": {
+          "extracted": [
+            {
+              "member": "ENDF-B-VIII.0_deuterons/d-001_H_002.endf",
+              "path": "data/raw/endf-b-viii.0/deuterons/d-001_H_002.endf",
+              "sha256": "49025dd6314dbf2826f33caf5d726a6e8da16f1a745b93f13e33bebdbf97e925",
+              "size_bytes": 46360
+            },
+            {
+              "member": "ENDF-B-VIII.0_deuterons/d-001_H_003.endf",
+              "path": "data/raw/endf-b-viii.0/deuterons/d-001_H_003.endf",
+              "sha256": "cad74baaed3e21f4ae80cbc53560032734284de298ac0ff45dad07b4f77b2063",
+              "size_bytes": 76000
+            },
+            {
+              "member": "ENDF-B-VIII.0_deuterons/d-002_He_003.endf",
+              "path": "data/raw/endf-b-viii.0/deuterons/d-002_He_003.endf",
+              "sha256": "f347192f43356f8975efb664f92ce6a9051cacc755793f96debd8caf977238bd",
+              "size_bytes": 45524
+            }
+          ]
+        },
+        "retrieved_at_utc": "2026-12-01T00:56:56+00:00"
+      },
+      {
+        "id": "exfortables",
+        "version": "exfortables_py commit f9c2d73f (tables dated 2026-09-07)",
+        "sha256": null,
+        "details": {
+          "repo": "IAEA-NDS/exfortables_py",
+          "commit": "f9c2d73f780b576cf1276b8e4018fddd1430fee8",
+          "paths": [
+            "d/H-3/d-n/xs",
+            "t/H-2/t-n/xs",
+            "d/H-2/d-n/xs",
+            "d/H-2/d-p/xs",
+            "d/He-3/d-p/xs",
+            "h/H-2/h-p/xs"
+          ],
+          "file_count": 154,
+          "files_manifest": "data/metadata/exfortables_files.json"
+        },
+        "retrieved_at_utc": "2026-12-01T00:58:01+00:00"
+      }
+    ],
+    "description": "EXFOR experimental σ and S-factor data for four light-ion fusion reactions after quality control (docs/DATASET_DOCUMENTATION.md)."
+  },
+  "limitations": [
+    "Valid only for ³H(d,n)⁴He, ²H(d,n)³He, ²H(d,p)³H and ³He(d,p)⁴He, between 10 keV and each reaction's breakup threshold, and only inside the energy range covered by training data. Other inputs are refused.",
+    "Learns a consensus of experiments that disagree in normalisation; it is not an evaluation and does not replace ENDF/B or R-matrix analyses.",
+    "Electron screening below 10 keV is not modelled; target-material effects are not features.",
+    "Experimental uncertainties are not used as fit weights (about half of the points have none); they are used only in diagnostics.",
+    "Intervals are conformal prediction intervals for a new measurement, validated per reaction on held-out experiments, not confidence intervals for the true S."
+  ],
+  "domains": {
+    "d3he": {
+      "reaction_id": "d3he",
+      "window_min_keV": 10.0,
+      "window_max_keV": 1460.7644497755246,
+      "train_min_keV": 10.1,
+      "train_max_keV": 863.2461536
+    },
+    "dd_n": {
+      "reaction_id": "dd_n",
+      "window_min_keV": 10.0,
+      "window_max_keV": 2224.5662308323517,
+      "train_min_keV": 10.14998627,
+      "train_max_keV": 1999.467125
+    },
+    "dd_p": {
+      "reaction_id": "dd_p",
+      "window_min_keV": 10.0,
+      "window_max_keV": 2224.5662308323517,
+      "train_min_keV": 10.00448666,
+      "train_max_keV": 1519.692172
+    },
+    "dt": {
+      "reaction_id": "dt",
+      "window_min_keV": 10.0,
+      "window_max_keV": 2224.5662308323517,
+      "train_min_keV": 10.4333051,
+      "train_max_keV": 2098.185778
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "description": "Curated fusion reactions. Every reaction can be visualized and gets Q-value/kinematics from AME2020. Only reactions with ml_supported=true have a trained model (Stage 6); for all others the ML panel reports 'unsupported'. Reaction notation is generated from target, projectile and products, never typed by hand. Reference keys point to docs/REFERENCES.md.",
+  "training_window_policy": {
+    "min_E_cm_keV": 10,
+    "max_E_cm": "lowest multi-body breakup threshold, computed from AME2020 masses",
+    "rationale": "Below 10 keV, laboratory data include electron-screening enhancement (Assenbaum et al., 1987). Above the breakup threshold, three-body channels open and the meaning of a two-body cross-section measurement becomes ambiguous. See docs/BLUEPRINT.md section 4.4."
+  },
+  "reactions": [
+    {
+      "id": "dt",
+      "short_label": "D–T",
+      "target": "H-3",
+      "projectile": "d",
+      "products": ["n", "He-4"],
+      "ml_supported": true,
+      "evaluated_reference": {"library": "ENDF/B-VIII.0", "sublibrary": "deuterons", "file": "d-001_H_003.endf", "mf": 3, "mt": 50},
+      "exfor_tables": [
+        {"path": "d/H-3/d-n/xs", "projectile": "d", "target": "H-3"},
+        {"path": "t/H-2/t-n/xs", "projectile": "t", "target": "H-2", "note": "inverse kinematics: triton beam on a deuterium target, same centre-of-mass reaction"}
+      ],
+      "references": ["Bosch & Hale 1992", "Brown et al. 2018", "de Souza et al. 2019 (PRC)"]
+    },
+    {
+      "id": "dd_n",
+      "short_label": "D–D (n branch)",
+      "target": "H-2",
+      "projectile": "d",
+      "products": ["n", "He-3"],
+      "ml_supported": true,
+      "evaluated_reference": {"library": "ENDF/B-VIII.0", "sublibrary": "deuterons", "file": "d-001_H_002.endf", "mf": 3, "mt": 50},
+      "exfor_tables": [{"path": "d/H-2/d-n/xs", "projectile": "d", "target": "H-2"}],
+      "references": ["Bosch & Hale 1992", "Brown et al. 2018"]
+    },
+    {
+      "id": "dd_p",
+      "short_label": "D–D (p branch)",
+      "target": "H-2",
+      "projectile": "d",
+      "products": ["p", "H-3"],
+      "ml_supported": true,
+      "evaluated_reference": {"library": "ENDF/B-VIII.0", "sublibrary": "deuterons", "file": "d-001_H_002.endf", "mf": 3, "mt": 600},
+      "exfor_tables": [{"path": "d/H-2/d-p/xs", "projectile": "d", "target": "H-2"}],
+      "references": ["Bosch & Hale 1992", "Brown et al. 2018"]
+    },
+    {
+      "id": "d3he",
+      "short_label": "D–³He",
+      "target": "He-3",
+      "projectile": "d",
+      "products": ["p", "He-4"],
+      "ml_supported": true,
+      "evaluated_reference": {"library": "ENDF/B-VIII.0", "sublibrary": "deuterons", "file": "d-002_He_003.endf", "mf": 3, "mt": 600},
+      "exfor_tables": [
+        {"path": "d/He-3/d-p/xs", "projectile": "d", "target": "He-3"},
+        {"path": "h/H-2/h-p/xs", "projectile": "h", "target": "H-2", "note": "inverse kinematics: ³He beam on a deuterium target, same centre-of-mass reaction"}
+      ],
+      "references": ["Bosch & Hale 1992", "Brown et al. 2018", "de Souza et al. 2019 (ApJ)"]
+    },
+    {
+      "id": "tt",
+      "short_label": "T–T",
+      "target": "H-3",
+      "projectile": "t",
+      "products": ["n", "n", "He-4"],
+      "ml_supported": false,
+      "unsupported_reason": "Only 3 experimental EXFOR cross-section tables were found (Stage 1 probe), too few for grouped validation.",
+      "references": []
+    },
+    {
+      "id": "p11b",
+      "short_label": "p–¹¹B",
+      "target": "B-11",
+      "projectile": "p",
+      "products": ["He-4", "He-4", "He-4"],
+      "ml_supported": false,
+      "unsupported_reason": "EXFOR data mix different channel definitions (α₀, α₁, three-alpha), which cannot be combined without a dedicated evaluation.",
+      "references": ["Nevins & Swain 2000"]
+    },
+    {
+      "id": "p6li",
+      "short_label": "p–⁶Li",
+      "target": "Li-6",
+      "projectile": "p",
+      "products": ["He-3", "He-4"],
+      "ml_supported": false,
+      "unsupported_reason": "Outside the v1 ML scope (decision D1 in docs/BLUEPRINT.md).",
+      "references": []
+    },
+    {
+      "id": "p7li",
+      "short_label": "p–⁷Li",
+      "target": "Li-7",
+      "projectile": "p",
+      "products": ["He-4", "He-4"],
+      "ml_supported": false,
+      "unsupported_reason": "Outside the v1 ML scope (decision D1 in docs/BLUEPRINT.md).",
+      "references": []
+    },
+    {
+      "id": "d6li",
+      "short_label": "D–⁶Li",
+      "target": "Li-6",
+      "projectile": "d",
+      "products": ["He-4", "He-4"],
+      "ml_supported": false,
+      "unsupported_reason": "Outside the v1 ML scope (decision D1 in docs/BLUEPRINT.md).",
+      "references": []
+    }
+  ]
+}
