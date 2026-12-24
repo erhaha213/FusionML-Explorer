@@ -202,7 +202,7 @@ def test_documented_script_commands_and_options_exist() -> None:
     commands = set()
     for document in DOCUMENTS:
         commands |= set(re.findall(r"python scripts/(\w+)\.py((?: [\w-]+)*)", _text(document)))
-    assert {c for c, _ in commands} == {"fetch_data", "build_dataset", "train"}
+    assert {c for c, _ in commands} == {"fetch_data", "build_dataset", "train", "build_site"}
     for script, args in commands:
         source = _text(PROJECT_ROOT / "scripts" / f"{script}.py")
         for arg in args.split():

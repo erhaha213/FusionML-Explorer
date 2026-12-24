@@ -29,3 +29,6 @@ Thumbs.db
 htmlcov/
 .ruff_cache/
 node_modules/
+
+# Static site built by scripts/build_site.py (published on the gh-pages branch)
+site/

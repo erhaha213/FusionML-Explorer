@@ -287,13 +287,33 @@ Errors always have the form `{"error": {"type": ..., "message": ...}}`:
 | 500 | A data file is present but damaged (`DataIntegrityError`, naming the file and the command that rebuilds it), or an unexpected error (`InternalError`; details only in the server log) |
 | 503 | Required data or the trained model is missing or unreadable; nothing is fabricated |
 
+## Publish on GitHub Pages
+
+GitHub Pages serves only static files, so the published version runs the same Python backend in the visitor's browser, using [Pyodide](https://pyodide.org) (Python compiled to WebAssembly). No server is needed. After downloading the data and training the model:
+
+```powershell
+python scripts/build_site.py --commit
+```
+
+```powershell
+git push origin gh-pages
+```
+
+The first command builds `site/` and commits it to the local `gh-pages` branch; the second publishes it. In the repository's **Settings → Pages**, the source must be the `gh-pages` branch, folder `/ (root)`.
+
+Differences from the local app:
+
+- The first visit downloads Python and its libraries from the jsDelivr CDN and can take up to a minute. The local app still makes no request to any other site.
+- Pyodide has its own library versions, including scikit-learn 1.8.0, so the model card shows a version warning. For version 0.1.0, physics values, predictions and graph data matched the local app to better than 1 part in 10¹¹.
+- There is no `/docs` page, and `/api` is reachable only from the page itself.
+
 ## Run the tests
 
 ```powershell
 python -m pytest
 ```
 
-This runs all 338 tests in 2–4 minutes, depending on the machine. Tests that need the downloaded data, the processed dataset or the trained model are skipped when those are missing, and say why. To skip the browser tests:
+This runs all 344 tests in 2–4 minutes, depending on the machine. Tests that need the downloaded data, the processed dataset or the trained model are skipped when those are missing, and say why. To skip the browser tests:
 
 ```powershell
 python -m pytest -m "not e2e"
