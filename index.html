@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FusionML Explorer</title>
+  <meta name="description" content="Educational fusion-physics explorer: illustrative visualization, AME2020-based reaction physics, EXFOR/ENDF data and a validated machine-learning model of fusion S-factors.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230b1220'/%3E%3Ccircle cx='12' cy='16' r='6' fill='%2322d3ee'/%3E%3Ccircle cx='21' cy='16' r='6' fill='%23f59e0b'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/visualization.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.min.js" } }</script>
+  <script src="pages-backend.js"></script>
+  <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#explorer" aria-label="FusionML Explorer, back to the explorer">
+      <svg class="brand__logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="none" stroke="currentColor" stroke-opacity=".35"/><circle cx="12" cy="16" r="6" fill="var(--cyan)"/><circle cx="21" cy="16" r="6" fill="var(--orange)" fill-opacity=".9"/></svg>
+      <span class="brand__text"><span class="brand__name">FusionML Explorer</span><span class="brand__tag">Fusion physics · experimental data · machine learning</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#explorer">Explorer</a>
+      <a href="#learn">Learn</a>
+      <a href="#panel-ml">Model</a>
+      <a href="#sources">Sources</a>
+      <a href="#about">About</a>
+      
+    </nav>
+    <div id="backend-status" class="status-chip" role="status" aria-live="polite">Connecting…</div>
+  </header>
+
+  <main id="main">
+    <p class="notice" role="note">
+      Educational tool. Physics values come from <strong>AME2020</strong> masses and <strong>CODATA 2022</strong> constants, measured data from <strong>EXFOR</strong>,
+      evaluated curves from <strong>ENDF/B-VIII.0</strong>, and predictions from a <strong>validated ML model</strong>. Animations are illustrative.
+      Nothing here describes or recommends real fusion apparatus or operating conditions.
+    </p>
+
+    <div id="explorer" class="layout">
+      <!-- ============================== left column ============================== -->
+      <div class="col col--left">
+        <section class="panel" id="panel-reaction" aria-labelledby="h-reaction">
+          <header class="panel__head"><h2 id="h-reaction">Reaction</h2></header>
+          <div class="panel__body">
+            <div class="tabs" role="tablist" aria-label="How to choose a reaction">
+              <button type="button" role="tab" id="tab-presets" aria-controls="presets" aria-selected="true">Curated</button>
+              <button type="button" role="tab" id="tab-custom" aria-controls="custom" aria-selected="false" tabindex="-1">Build your own</button>
+            </div>
+
+            <div id="presets" role="tabpanel" aria-labelledby="tab-presets">
+              <div id="preset-list" class="preset-list" role="radiogroup" aria-label="Curated fusion reactions" aria-busy="true"></div>
+            </div>
+
+            <div id="custom" role="tabpanel" aria-labelledby="tab-custom" hidden>
+              <div class="field">
+                <label for="sel-element">Target element</label>
+                <select id="sel-element"></select>
+              </div>
+              <div class="field">
+                <label for="sel-isotope">Target isotope</label>
+                <select id="sel-isotope"></select>
+                <p class="hint" id="isotope-hint">Masses from AME2020. “est.” marks values estimated from systematics, not measured.</p>
+              </div>
+              <div class="field">
+                <label for="sel-particle">Incident particle (conceptual)</label>
+                <select id="sel-particle"></select>
+              </div>
+              <fieldset class="field channel-list" id="channel-fieldset">
+                <legend>Final state (energetically allowed two-body channels)</legend>
+                <div id="channel-list" aria-live="polite"></div>
+              </fieldset>
+            </div>
+
+            <div class="reaction-display" aria-live="polite">
+              <span class="eyebrow">Selected</span>
+              <output id="reaction-notation" class="notation">–</output>
+              <div id="reaction-equation" class="muted"></div>
+              <div id="reaction-badges" class="badges"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-controls" aria-labelledby="h-controls">
+          <header class="panel__head"><h2 id="h-controls">Visual parameters</h2><span class="badge badge--visual">visual only</span></header>
+          <form class="panel__body controls" id="controls-form" novalidate>
+            <div class="field field--inline">
+              <label for="ctl-target-color">Nucleus colour</label>
+              <input type="color" id="ctl-target-color" name="target.color" value="#64b5f6">
+            </div>
+            <div class="field">
+              <label for="ctl-radius">Nucleus size <output for="ctl-radius" id="out-radius">1.0</output></label>
+              <input type="range" id="ctl-radius" name="target.visual_radius" min="0.2" max="5" step="0.1" value="1">
+            </div>
+            <div class="field field--inline">
+              <label for="ctl-beam-color">Beam colour</label>
+              <input type="color" id="ctl-beam-color" name="beam.color" value="#00e5ff">
+            </div>
+            <div class="field">
+              <label for="ctl-beam-width">Beam width <output for="ctl-beam-width" id="out-beam-width">2.0</output></label>
+              <input type="range" id="ctl-beam-width" name="beam.width" min="0.1" max="10" step="0.1" value="2">
+            </div>
+            <div class="field">
+              <label for="ctl-speed">Animation speed <output for="ctl-speed" id="out-speed">1.0×</output></label>
+              <input type="range" id="ctl-speed" name="beam.animation_speed" min="0" max="5" step="0.1" value="1">
+            </div>
+            <div class="field">
+              <label for="ctl-intensity">Beam glow <output for="ctl-intensity" id="out-intensity">0.70</output></label>
+              <input type="range" id="ctl-intensity" name="beam.visual_intensity" min="0" max="1" step="0.05" value="0.7">
+            </div>
+            <div class="field">
+              <label for="ctl-brightness">Scene brightness <output for="ctl-brightness" id="out-brightness">1.0×</output></label>
+              <input type="range" id="ctl-brightness" name="brightness" min="0.2" max="2" step="0.1" value="1">
+            </div>
+            <div class="field">
+              <span class="field__label" id="lbl-display">Display mode</span>
+              <div class="segmented" role="radiogroup" aria-labelledby="lbl-display">
+                <label><input type="radio" name="display_mode" value="3d" aria-label="3D display" checked><span>3D</span></label>
+                <label><input type="radio" name="display_mode" value="2d" aria-label="2D display"><span>2D</span></label>
+              </div>
+            </div>
+            <div class="field field--inline">
+              <label for="ctl-labels">Show labels</label>
+              <input type="checkbox" id="ctl-labels" name="show_labels" checked>
+            </div>
+            <div class="field field--inline">
+              <label for="ctl-beam-enabled">Show beam</label>
+              <input type="checkbox" id="ctl-beam-enabled" name="beam.enabled" checked>
+            </div>
+            <div class="controls__footer">
+              <button type="button" class="btn btn--ghost" id="btn-reset-visual">Reset visuals</button>
+              <span id="config-status" class="muted small" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </section>
+      </div>
+
+      <!-- ============================== centre column ============================== -->
+      <div class="col col--center">
+        <section class="panel panel--viz" id="panel-visualization" aria-labelledby="h-viz">
+          <header class="panel__head">
+            <h2 id="h-viz">Visualization</h2>
+            <span class="badge badge--visual">illustrative</span>
+          </header>
+          <div class="panel__body">
+            <div id="viz-stage" class="viz-stage" aria-describedby="viz-summary"></div>
+            <div class="viz-toolbar" role="group" aria-label="Animation controls">
+              <button type="button" class="btn btn--primary" id="btn-play">Play</button>
+              <button type="button" class="btn" id="btn-pause">Pause</button>
+              <button type="button" class="btn" id="btn-reset">Reset</button>
+              <span id="anim-state" class="muted small" aria-live="polite"></span>
+              <span class="viz-hint" id="viz-hint">3D: drag, or focus the view and use the arrow keys, to rotate</span>
+            </div>
+            <div id="viz-summary" class="viz-summary" aria-live="polite"></div>
+            <p class="notice notice--small" id="viz-notice">Illustrative animation: not to scale and not a physical simulation. Sizes, colours, timing and visual parameters have no physical meaning. Products' directions and speeds are qualitative, though the lighter of two products moves faster, as momentum conservation requires.</p>
+          </div>
+        </section>
+
+        <section class="panel" id="panel-graph" aria-labelledby="h-graph">
+          <header class="panel__head"><h2 id="h-graph">Cross-section data</h2></header>
+          <div class="panel__body">
+            <div class="graph-toolbar">
+              <div class="segmented" role="radiogroup" aria-label="Quantity">
+                <label><input type="radio" name="quantity" value="S" aria-label="S-factor S(E)" checked><span>S-factor S(E)</span></label>
+                <label><input type="radio" name="quantity" value="sigma" aria-label="Cross-section σ(E)"><span>Cross-section σ(E)</span></label>
+              </div>
+              <fieldset class="layer-toggles">
+                <legend class="sr-only">Layers</legend>
+                <label><input type="checkbox" id="layer-experimental" aria-label="Show measured data (EXFOR)" checked> <span class="swatch swatch--exp" aria-hidden="true"></span>Measured (EXFOR)</label>
+                <label><input type="checkbox" id="layer-endf" aria-label="Show evaluated curve (ENDF/B-VIII.0)" checked> <span class="swatch swatch--endf" aria-hidden="true"></span>Evaluated (ENDF/B-VIII.0)</label>
+                <label><input type="checkbox" id="layer-ml" aria-label="Show ML prediction" checked> <span class="swatch swatch--ml" aria-hidden="true"></span>ML prediction</label>
+                <label><input type="checkbox" id="layer-outside" aria-label="Include measured points outside the training window" checked> <span class="swatch swatch--open" aria-hidden="true"></span>Points outside training window</label>
+              </fieldset>
+            </div>
+            <p class="graph-key" id="graph-key">
+              <span><span class="swatch swatch--band" aria-hidden="true"></span>ML 68 % / 90 % interval</span>
+              <span><span class="key-star" aria-hidden="true">★</span>Your prediction (bar: 90 % interval)</span>
+              <span><span class="swatch swatch--shade" aria-hidden="true"></span>Outside the ML training window</span>
+            </p>
+            <div id="graph-area" class="graph-area" aria-describedby="graph-summary" hidden></div>
+            <div id="graph-point" class="graph-point" aria-live="polite"></div>
+            <p class="hint" id="graph-hint">Hover for provenance. Click a measured point for its details, or the ML curve to predict at that energy. The camera icon in the chart toolbar downloads a PNG with a legend.</p>
+            <div id="graph-summary" class="graph-summary" aria-live="polite"></div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ============================== right column ============================== -->
+      <div class="col col--right">
+        <section class="panel" id="panel-science" aria-labelledby="h-science">
+          <header class="panel__head"><h2 id="h-science">Nuclear &amp; reaction data</h2></header>
+          <div class="panel__body" id="science-body" aria-live="polite"></div>
+        </section>
+
+        <section class="panel" id="panel-ml" aria-labelledby="h-ml">
+          <header class="panel__head"><h2 id="h-ml">ML prediction</h2><span class="badge badge--ml">model</span></header>
+          <div class="panel__body">
+            <form id="predict-form" class="predict-form" novalidate>
+              <div class="field">
+                <label for="inp-energy">Energy</label>
+                <div class="input-group">
+                  <input type="number" id="inp-energy" name="energy" min="0.001" max="100000" step="any" value="50" inputmode="decimal" aria-describedby="energy-hint">
+                  <span class="input-group__unit">keV</span>
+                  <select id="sel-frame" aria-label="Energy frame">
+                    <option value="cm">centre of mass</option>
+                    <option value="lab">lab (projectile)</option>
+                  </select>
+                </div>
+                <p class="hint" id="energy-hint"></p>
+              </div>
+              <button type="submit" class="btn btn--primary" id="btn-predict">Predict</button>
+            </form>
+            <div id="ml-result" class="ml-result" aria-live="polite"></div>
+            <details class="model-card" id="model-card">
+              <summary>About the model</summary>
+              <div id="model-card-body"></div>
+            </details>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ============================== learn ============================== -->
+    <section id="learn" class="panel panel--wide" aria-labelledby="h-learn">
+      <header class="panel__head"><h2 id="h-learn">Learn the physics</h2></header>
+      <div class="panel__body learn">
+        <details open>
+          <summary>What is nuclear fusion?</summary>
+          <p>In a fusion reaction two light nuclei come together and rearrange into new products. When the products' total rest mass is smaller than that of the reactants, the difference is released as kinetic energy of the products. The reactions in this explorer, such as D–T, D–D and D–³He, are light-ion reactions studied both for fusion energy research and in nuclear astrophysics.</p>
+        </details>
+        <details>
+          <summary>Nuclear composition and isotopes</summary>
+          <p>A nucleus has <em>Z</em> protons and <em>N</em> neutrons, so its mass number is <em>A</em> = <em>Z</em> + <em>N</em>. Isotopes of an element share <em>Z</em> but differ in <em>N</em>. The notation ᴬX puts the mass number before the symbol: ⁴He has Z = 2 and N = 2. Masses shown here come from the AME2020 evaluation. Values that AME2020 estimates from systematics rather than measures are labelled “estimated”.</p>
+          <p class="cite">Wang et al. (2021); Huang et al. (2021).</p>
+        </details>
+        <details>
+          <summary>Reaction notation</summary>
+          <p>A reaction is written <em>A</em>(<em>a</em>,<em>b</em>)<em>B</em>: target <em>A</em>, projectile <em>a</em>, light outgoing particle <em>b</em>, residual nucleus <em>B</em>. For example ³H(d,n)⁴He means d + ³H → n + ⁴He. Electric charge (Z) and nucleon number (A) must be the same on both sides. The explorer rejects proposals that violate either.</p>
+        </details>
+        <details>
+          <summary>Mass–energy equivalence and the Q-value</summary>
+          <p>Mass and energy are related by E = mc². The energy released by a reaction is its Q-value, Q = (Σ m<sub>initial</sub> − Σ m<sub>final</sub>)·c². Here 1 u = 931.494 103 72 MeV (CODATA 2022). Atomic masses are used; the electron masses cancel because charge is conserved. A positive Q means energy is released. In a two-body final state, conservation of energy and momentum fixes how the products share that energy: the lighter product carries most of it.</p>
+          <p class="cite">Mohr et al. (2025); Wang et al. (2021).</p>
+        </details>
+        <details>
+          <summary>Cross-section and the astrophysical S-factor</summary>
+          <p>The cross-section σ measures how likely a reaction is, as an effective area. It is quoted in barns, where 1 b = 10⁻²⁸ m². At low energies σ falls extremely steeply, because the nuclei must tunnel through their mutual Coulomb repulsion. This behaviour is written σ(E) = S(E)/E · exp(−√(E<sub>G</sub>/E)), with the Gamow energy E<sub>G</sub> = 2μc²(παZ₁Z₂)². The S-factor S(E) contains the nuclear physics and varies slowly, which is why the ML model learns S rather than σ.</p>
+          <p class="cite">Angulo et al. (1999); Adelberger et al. (2011); Bosch &amp; Hale (1992).</p>
+        </details>
+        <details>
+          <summary>Coulomb barrier and quantum tunnelling</summary>
+          <p>Two positive nuclei repel each other. A simple estimate of the barrier height treats them as touching spheres: V<sub>C</sub> = 1.44 MeV·fm · Z₁Z₂ / R, with R = r₀(A₁<sup>⅓</sup> + A₂<sup>⅓</sup>). Because r₀ is a convention (about 1.2–1.5 fm), the explorer shows a range rather than a single value. Fusion actually happens at energies far below this barrier, through quantum tunnelling.</p>
+        </details>
+        <details>
+          <summary>Measured, evaluated and ML data</summary>
+          <p><strong>Measured:</strong> experimental points from the EXFOR library, each linked to its original experiment. <strong>Evaluated:</strong> ENDF/B-VIII.0 curves from R-matrix analyses that were fitted to many of those experiments. <strong>ML:</strong> a Gaussian-process model trained on the measured data. It is evaluated on experiments it never saw, and it answers only inside its validated energy range. Its intervals show where a new, independent measurement is expected to fall.</p>
+          <p class="cite">Otuka et al. (2014); Brown et al. (2018); Rasmussen &amp; Williams (2005); Lei et al. (2018).</p>
+        </details>
+        <details>
+          <summary>Limitations of simplified models</summary>
+          <ul>
+            <li>The barrier estimate is classical and depends on the radius convention.</li>
+            <li>The animation is illustrative: sizes, speeds and colours have no physical meaning.</li>
+            <li>Below 10 keV, laboratory data include electron-screening effects (Assenbaum et al., 1987), so the model is not used there.</li>
+            <li>The ML model covers four reactions and does not replace evaluated nuclear data.</li>
+            <li>No plasma, reactor or apparatus quantities are calculated.</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============================== sources ============================== -->
+    <section id="sources" class="panel panel--wide" aria-labelledby="h-sources">
+      <header class="panel__head"><h2 id="h-sources">Data sources</h2></header>
+      <div class="panel__body" id="sources-body" aria-live="polite"></div>
+    </section>
+
+    <!-- ============================== about ============================== -->
+    <section id="about" class="panel panel--wide" aria-labelledby="h-about">
+      <header class="panel__head"><h2 id="h-about">About</h2></header>
+      <div class="panel__body prose">
+        <p>FusionML Explorer is an educational project that combines nuclear-physics visualization, deterministic reaction physics, curated experimental data and a machine-learning model whose accuracy and validity domain are measured on experiments it was not trained on.</p>
+        <p>The interactive concept was inspired by the LearnMatSci <em>Fusion Reaction Visualizer</em>. No code, text or design was copied.</p>
+        <p>The project's <code>docs/</code> folder explains how to use this interface (<code>USER_GUIDE.md</code>), and documents the methods, data processing, model evaluation and verified references: <code>SCIENTIFIC_METHOD.md</code>, <code>DATASET_DOCUMENTATION.md</code>, <code>MODEL_EVALUATION.md</code> and <code>REFERENCES.md</code>.</p>
+        <p>EXFOR-derived data are licensed CC BY-SA 4.0 (IAEA Nuclear Data Section and the original experiments). ENDF/B-VIII.0 data come from the U.S. National Nuclear Data Center.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>FusionML Explorer: an educational tool. It provides no guidance for fusion apparatus, beams, accelerators, plasmas or reactors.</p>
+  </footer>
+</body>
+</html>

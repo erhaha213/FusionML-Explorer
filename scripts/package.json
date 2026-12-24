@@ -1,0 +1,5 @@
+{
+  "type": "module",
+  "private": true,
+  "description": "Marks the frontend scripts as ES modules for the Node unit tests (node --test tests/frontend)."
+}
